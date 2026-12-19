@@ -87,16 +87,16 @@ export const posts = [
     "h2": "Explore Our Plots"
    },
    {
-    "img": "/images/blog/glamping-tents.jpg",
-    "alt": "Campsyde, nature-led stays"
+    "img": "/images/blog/naturesyde2.jpg",
+    "alt": ""
    },
    {
     "img": "/images/blog/smart-investment-near-mumbai.jpg",
     "alt": "Open land near Mumbai and Nashik"
    },
    {
-    "img": "/images/blog/bunglows-near-nashik.jpg",
-    "alt": "Farmsyde bungalows"
+    "img": "/images/blog/monsoon1.jpg",
+    "alt": ""
    },
    {
     "h2": "Own Land That Grows With You"
@@ -344,8 +344,8 @@ export const posts = [
     "li": "A long-term land investment in a growing region"
    },
    {
-    "img": "/images/blog/villas-near-nashik.jpg",
-    "alt": "Villas at Mountainsyde, a completed Touchwood project"
+    "img": "/images/blog/pimplad4.jpg",
+    "alt": ""
    },
    {
     "h2": "What to Check Before You Choose"
@@ -367,12 +367,12 @@ export const posts = [
     "alt": "Hillsyde, Igatpuri"
    },
    {
-    "img": "/images/blog/villas-near-nashik.jpg",
-    "alt": "Mountainsyde, Igatpuri"
+    "img": "/images/blog/best-plots-igatpuri.jpg",
+    "alt": ""
    },
    {
-    "img": "/images/blog/glamping-tents.jpg",
-    "alt": "Campsyde"
+    "img": "/images/blog/naplotsnashik.jpg",
+    "alt": ""
    },
    {
     "h2": "Own Land That Grows With You"
@@ -586,8 +586,8 @@ export const posts = [
     "p": "Many buyers do not plan to live full time. Weekend homes near Nashik and second homes near Nashik are a popular choice for families in Mumbai, Pune and Nashik who want a getaway of their own. If you prefer a larger canvas with space for a garden, fruit trees and a sit-out, farmhouse plots near Nashik can be a great fit. Whichever you choose, think about how easy it will be to maintain the property when you are away, and whether the project offers support for upkeep."
    },
    {
-    "img": "/images/blog/bunglows-near-nashik.jpg",
-    "alt": "Bungalows at Farmsyde, a completed Touchwood Lifespaces project"
+    "img": "/images/blog/hillsydeplot.jpg",
+    "alt": ""
    },
    {
     "h2": "Meet NatureSyde Nashik by Touchwood Lifespaces"
@@ -654,12 +654,12 @@ export const posts = [
     "alt": "NatureSyde"
    },
    {
-    "img": "/images/blog/bunglows-near-nashik.jpg",
-    "alt": "Farmsyde"
+    "img": "/images/blog/natureroi.jpg",
+    "alt": ""
    },
    {
-    "img": "/images/blog/villas-near-nashik.jpg",
-    "alt": "Mountainsyde"
+    "img": "/images/blog/pimplad.jpg",
+    "alt": ""
    }
   ]
  },
@@ -668,7 +668,7 @@ export const posts = [
   "title": "Where Can I Buy NA Plots Near Mumbai for Building My Dream Home?",
   "excerpt": "For many Mumbai families, the dream is simple: a home of your own with a garden, a hill view and no traffic at the gate. The good news is that you do not have to go far. NA plots near Mumbai,…",
   "tag": "Guide",
-  "image": "/images/blog/villas-near-nashik.jpg",
+  "image": "/images/blog/na-plots-near-nashik.jpg",
   "read": 5,
   "body": [
    {
@@ -693,8 +693,8 @@ export const posts = [
     "p": "Land inside Mumbai is out of reach for most buyers, and apartments leave little room to personalise. Looking a little beyond the city changes that. NA plots for sale near Mumbai give you space to design your own bungalow, plant a garden and create a home that fits your family. Better roads and improved connectivity have also made it much easier to live on, or visit, a plot outside the city."
    },
    {
-    "img": "/images/blog/villas-near-nashik.jpg",
-    "alt": "Villas at Mountainsyde, Igatpuri by Touchwood Lifespaces"
+    "img": "/images/blog/web-banner.jpg",
+    "alt": ""
    },
    {
     "h2": "What Does \"NA Plot\" Mean and Why Does It Matter?"
@@ -760,8 +760,8 @@ export const posts = [
     "p": "Not everyone wants to live full time outside the city. Weekend home plots near Mumbai and second home plots near Mumbai are ideal if you want a place for family getaways, festivals and long weekends. If you dream of a garden, fruit trees and open space, farmhouse plots near Mumbai give you the room to create it. A plot can also generate value over time, since you can build later, hold it, or rent a finished home when you are away."
    },
    {
-    "img": "/images/blog/bunglows-near-nashik.jpg",
-    "alt": "Bungalows at Farmsyde, a completed Touchwood Lifespaces project"
+    "img": "/images/blog/invest-earn.jpg",
+    "alt": ""
    },
    {
     "h2": "Investment Plots Near Mumbai: Think Long Term"
@@ -812,12 +812,12 @@ export const posts = [
     "h2": "Explore Our Plots"
    },
    {
-    "img": "/images/blog/villas-near-nashik.jpg",
-    "alt": "Mountainsyde Igatpuri"
+    "img": "/images/blog/smart-investment-near-mumbai.jpg",
+    "alt": ""
    },
    {
-    "img": "/images/blog/bunglows-near-nashik.jpg",
-    "alt": "Farmsyde"
+    "img": "/images/blog/paradise.jpg",
+    "alt": ""
    },
    {
     "img": "/images/blog/naturesyde3.jpg",
@@ -940,8 +940,8 @@ export const posts = [
     "p": "If you are also comparing a pure veg resort in Igatpuri or a family resort near Mumbai for a trial weekend, Touchwood Bliss is a popular resort with mountain views in Igatpuri and an easy way to experience the neighbourhood first."
    },
    {
-    "img": "/images/blog/tent-house.jpg",
-    "alt": "Nature stay at Touchwood Bliss, Igatpuri"
+    "img": "/images/blog/pimplad2.jpg",
+    "alt": ""
    },
    {
     "h2": "6 Invest. Earn. Enjoy."
@@ -1001,8 +1001,8 @@ export const posts = [
     "alt": "Hillnest clubhouse"
    },
    {
-    "img": "/images/blog/tent-house.jpg",
-    "alt": "Touchwood Bliss"
+    "img": "/images/blog/countrysyde.jpg",
+    "alt": ""
    },
    {
     "h2": "Frequently Asked Questions"
@@ -1127,8 +1127,8 @@ export const posts = [
     "p": "Hillnest is right next to Touchwood Bliss on Bhavali Dam Road, which makes it a home close to a well-known nature resort in Igatpuri and a resort near Bhavali Dam. Touchwood Bliss is a pure vegetarian, alcohol-free retreat that many families visit as a popular weekend resort near Mumbai. For buyers, it is a simple way to experience the area before you decide: a private Hillnest site visit includes a walk through Touchwood Bliss."
    },
    {
-    "img": "/images/blog/tent-house.jpg",
-    "alt": "Nature stay at Touchwood Bliss, Igatpuri"
+    "img": "/images/blog/na-plots-igatpuri-offers.jpg",
+    "alt": ""
    },
    {
     "h2": "6 Getting There from Mumbai and Nashik"
@@ -1182,8 +1182,8 @@ export const posts = [
     "alt": "Hillnest garden"
    },
    {
-    "img": "/images/blog/tent-house.jpg",
-    "alt": "Touchwood Bliss"
+    "img": "/images/blog/pimplad3.jpg",
+    "alt": ""
    },
    {
     "h2": "Frequently Asked Questions"
@@ -1266,8 +1266,8 @@ export const posts = [
     "p": "Submit plans for the required permissions and choose a contractor with a verifiable track record. Review the construction schedule in stages, not just at the end."
    },
    {
-    "img": "/images/blog/bunglows-near-nashik.jpg",
-    "alt": "Bungalows at Farmsyde, a completed Touchwood project"
+    "img": "/images/blog/best-resort-plots-in-nashik.jpg",
+    "alt": ""
    },
    {
     "h2": "Step 5: Landscaping and Move-In"
@@ -1291,8 +1291,8 @@ export const posts = [
     "li": "Support from a team that has completed projects"
    },
    {
-    "img": "/images/blog/villas-near-nashik.jpg",
-    "alt": "Villas at Mountainsyde, Igatpuri"
+    "img": "/images/blog/plots-for-investment.jpg",
+    "alt": ""
    },
    {
     "p": "Ready to start? Explore our plotting projects and take the first step toward the home you have always imagined."
@@ -1305,12 +1305,12 @@ export const posts = [
     "alt": "Naturesyde"
    },
    {
-    "img": "/images/blog/bunglows-near-nashik.jpg",
-    "alt": "Farmsyde"
+    "img": "/images/photos/naturesyde/4.jpg",
+    "alt": ""
    },
    {
-    "img": "/images/blog/glamping-tents.jpg",
-    "alt": "Campsyde"
+    "img": "/images/photos/greensyde/3.jpg",
+    "alt": ""
    },
    {
     "h2": "Own Land That Grows With You"
@@ -1428,7 +1428,7 @@ export const posts = [
   "title": "A Plot Today, A Home Designed Around Your Dreams Tomorrow",
   "excerpt": "Every home begins as an idea. The smartest way to start that idea is not with a flat in a crowded tower, but with a piece of land that is truly yours. Here is why more families are choosing NA plots…",
   "tag": "Living",
-  "image": "/images/blog/mission.jpg",
+  "image": "/images/photos/hillsyde/2.jpg",
   "read": 3,
   "body": [
    {
@@ -1465,8 +1465,8 @@ export const posts = [
     "p": "Land is also patient. You can buy today, enjoy weekends on it, and begin construction when your plans, budget and family are ready. For many buyers across Mumbai, Pune and Nashik, that flexibility is a real advantage."
    },
    {
-    "img": "/images/blog/bestvilla.jpg",
-    "alt": "Villa with landscaped surroundings at Touchwood Bliss, Igatpuri"
+    "img": "/images/photos/valleysyde/1.jpg",
+    "alt": ""
    },
    {
     "h2": "Why Igatpuri Is a Rising Choice in Nashik Real Estate"
@@ -1487,8 +1487,8 @@ export const posts = [
     "li": "Open land with space for villas, farmhouses and gardens"
    },
    {
-    "img": "/images/blog/vision.jpg",
-    "alt": "Family spending calm time in green surroundings near Igatpuri"
+    "img": "/images/photos/greensyde/5.jpg",
+    "alt": ""
    },
    {
     "h2": "What NA Actually Means for You"
@@ -1524,8 +1524,8 @@ export const posts = [
     "p": "A developer with completed work you can walk through is the best proof of intent."
    },
    {
-    "img": "/images/blog/machan.jpg",
-    "alt": "Elevated machan stay in rainforest setting at Touchwood Bliss"
+    "img": "/images/photos/naturesyde/1.jpg",
+    "alt": ""
    },
    {
     "p": "At Touchwood Lifespaces, our layouts begin with the land and its surroundings. See our ongoing projects or read about NA plots near Mumbai."
@@ -1555,8 +1555,8 @@ export const posts = [
     "li": "Confirm what you can build and the applicable rules"
    },
    {
-    "img": "/images/blog/values.jpg",
-    "alt": "Calm green surroundings reflecting the values of Touchwood Bliss"
+    "img": "/images/blog/naturesyde2.jpg",
+    "alt": ""
    },
    {
     "p": "Note: no real estate purchase can promise guaranteed returns. Always verify documents independently and take professional legal advice."
@@ -1601,7 +1601,7 @@ export const posts = [
   "title": "What Can You Really Build on an NA Plot in Igatpuri?",
   "excerpt": "You have found NA plots for sale in Igatpuri. The next question is the exciting one: what can you actually build? From a family villa to a weekend retreat, here is a clear look at your options and…",
   "tag": "Guide",
-  "image": "/images/blog/machan.jpg",
+  "image": "/images/blog/monsoon1.jpg",
   "read": 3,
   "body": [
    {
@@ -1635,8 +1635,8 @@ export const posts = [
     "p": "An NA (non-agricultural) plot is land that has been permitted for residential or other non-farm use. That is what makes NA plots for sale in Igatpuri attractive: the land is ready to be planned into a home rather than farmed. Exactly what you can build depends on the sanctioned layout, plot size and local planning rules, so the first step is always to read what your plot is approved for."
    },
    {
-    "img": "/images/blog/pool.jpg",
-    "alt": "Swimming pool surrounded by greenery at Touchwood Bliss"
+    "img": "/images/blog/pimplad4.jpg",
+    "alt": ""
    },
    {
     "h2": "6 Things You Can Build on an NA Plot in Igatpuri"
@@ -1678,8 +1678,8 @@ export const posts = [
     "p": "Cool weather, fresh air and calm surroundings suit a slower, healthier lifestyle."
    },
    {
-    "img": "/images/blog/aboutbanner.jpg",
-    "alt": "Touchwood Bliss nature retreat in the green hills of Igatpuri"
+    "img": "/images/blog/best-plots-igatpuri.jpg",
+    "alt": ""
    },
    {
     "h2": "Which Option Suits You?"
@@ -1715,8 +1715,8 @@ export const posts = [
     "p": "Igatpuri sees heavy monsoon rain, so a hill home should work with its terrain. Plan stormwater paths, use sloped roofs, choose weather-resistant materials and orient windows toward views and cross-breezes. Our post on hidden infrastructure explains why drainage and water planning matter so much."
    },
    {
-    "img": "/images/blog/pool2.jpg",
-    "alt": "Pool with mountain greenery at Touchwood Bliss resort"
+    "img": "/images/blog/naplotsnashik.jpg",
+    "alt": ""
    },
    {
     "p": "Explore our ongoing projects to see how Touchwood Lifespaces plans nature-inspired plots near Nashik."
@@ -1785,7 +1785,7 @@ export const posts = [
   "title": "The Freedom of Owning Land: Design Your Space, Your Way",
   "excerpt": "Owning land changes how you think about home. There is no shared wall, no fixed plan, no one else deciding. With residential NA plots in Igatpuri, the space is yours to shape, from the first sketch…",
   "tag": "Living",
-  "image": "/images/blog/pool2.jpg",
+  "image": "/images/blog/hillsydeplot.jpg",
   "read": 3,
   "body": [
    {
@@ -1816,8 +1816,8 @@ export const posts = [
     "p": "Freedom is not just a bigger home. It is the ability to decide how your family lives. Where the kitchen opens, where the morning tea happens, how far the nearest neighbour sits. Residential NA plots in Igatpuri let you decide all of it, while the surrounding hills do the rest."
    },
    {
-    "img": "/images/blog/vision.jpg",
-    "alt": "Family enjoying a peaceful green setting in Igatpuri"
+    "img": "/images/blog/natureroi.jpg",
+    "alt": ""
    },
    {
     "h2": "5 Ways to Design Your Space, Your Way"
@@ -1853,8 +1853,8 @@ export const posts = [
     "p": "Stone, wood and tiles suited to the hill climate age gracefully and cost less to maintain."
    },
    {
-    "img": "/images/blog/bestvilla.jpg",
-    "alt": "Landscaped villa at Touchwood Bliss, Igatpuri"
+    "img": "/images/blog/pimplad.jpg",
+    "alt": ""
    },
    {
     "h2": "Freedom, Privacy and Value"
@@ -1866,8 +1866,8 @@ export const posts = [
     "p": "Igatpuri’s appeal is its landscape: misty monsoons, green slopes and clean, cool air. Owning a plot here is a way to bring that into daily life instead of visiting it on weekends. It is also why nature-inspired layouts, like those at Touchwood Lifespaces, are drawing interest in real estate in Nashik from buyers who want more than four walls."
    },
    {
-    "img": "/images/blog/mission.jpg",
-    "alt": "Open green landscape at Touchwood Bliss, Igatpuri"
+    "img": "/images/blog/na-plots-near-nashik.jpg",
+    "alt": ""
    },
    {
     "h2": "How to Choose the Right Plot"
@@ -1894,8 +1894,8 @@ export const posts = [
     "p": "Browse our ongoing projects, learn why Igatpuri keeps drawing buyers, or compare NA plots near Mumbai."
    },
    {
-    "img": "/images/blog/values.jpg",
-    "alt": "Calm green setting that reflects Touchwood Bliss values"
+    "img": "/images/blog/web-banner.jpg",
+    "alt": ""
    },
    {
     "p": "Note: no real estate purchase can promise guaranteed returns. Always verify documents independently and take professional legal advice."
@@ -1940,12 +1940,12 @@ export const posts = [
   "title": "The Infrastructure You Don’t See: Behind Every Well-Planned Residential Development",
   "excerpt": "A practical guide by Touchwood Lifespaces",
   "tag": "Guide",
-  "image": "/images/blog/aboutbanner.jpg",
+  "image": "/images/blog/naturesyde3.jpg",
   "read": 2,
   "body": [
    {
-    "img": "/images/blog/aboutbanner.jpg",
-    "alt": "Touchwood Bliss nature retreat set amid the green hills of Igatpuri"
+    "img": "/images/blog/invest-earn.jpg",
+    "alt": ""
    },
    {
     "p": "A practical guide by Touchwood Lifespaces"
@@ -1963,8 +1963,8 @@ export const posts = [
     "p": "Anyone can make a layout look good on a brochure. A well-planned residential development is different: it is designed from the ground up, starting with how water arrives, how rain leaves, how power is delivered and how people move. When these are right, nobody notices them. When they are wrong, everybody does."
    },
    {
-    "img": "/images/blog/bestvilla.jpg",
-    "alt": "Well-planned villa with landscaped surroundings at Touchwood Bliss, Igatpuri"
+    "img": "/images/blog/smart-investment-near-mumbai.jpg",
+    "alt": ""
    },
    {
     "h2": "7 Layers You Never See"
@@ -1982,8 +1982,8 @@ export const posts = [
     "p": "A dependable source, proper storage and rainwater harvesting protect a community from shortages, especially in dry months."
    },
    {
-    "img": "/images/blog/pool.jpg",
-    "alt": "Swimming pool surrounded by greenery at Touchwood Bliss"
+    "img": "/images/blog/paradise.jpg",
+    "alt": ""
    },
    {
     "h3": "Drainage and stormwater"
@@ -1998,8 +1998,8 @@ export const posts = [
     "p": "Load planning, transformers and buried cables improve reliability and keep the skyline clean and safe."
    },
    {
-    "img": "/images/blog/vision.jpg",
-    "alt": "Family spending time together in a calm green setting"
+    "img": "/images/blog/pimplad2.jpg",
+    "alt": ""
    },
    {
     "h3": "Sewage and waste handling"
@@ -2020,19 +2020,19 @@ export const posts = [
     "p": "Gated access, street lighting and mobile or internet coverage turn bare land into a place you are comfortable living in."
    },
    {
-    "img": "/images/blog/machan.jpg",
-    "alt": "Elevated machan stay in the rainforest setting at Touchwood Bliss"
+    "img": "/images/blog/countrysyde.jpg",
+    "alt": ""
    },
    {
-    "img": "/images/blog/mission.jpg",
-    "alt": "Green landscape view at Touchwood Bliss, Igatpuri"
+    "img": "/images/blog/na-plots-igatpuri-offers.jpg",
+    "alt": ""
    },
    {
     "h2": "What You See vs What Lies Beneath"
    },
    {
-    "img": "/images/blog/pool2.jpg",
-    "alt": "Pool view with mountain greenery at Touchwood Bliss resort"
+    "img": "/images/blog/pimplad3.jpg",
+    "alt": ""
    },
    {
     "p": "At Touchwood Lifespaces, projects begin with the land and its infrastructure: gated layouts, clear NA titles and planning that respects the surroundings. Explore our ongoing projects or read about NA plots near Mumbai."
@@ -2059,8 +2059,8 @@ export const posts = [
     "li": "Does the developer have completed projects you can visit?"
    },
    {
-    "img": "/images/blog/values.jpg",
-    "alt": "Calm green surroundings that reflect the values behind Touchwood Bliss"
+    "img": "/images/blog/best-resort-plots-in-nashik.jpg",
+    "alt": ""
    },
    {
     "p": "Note: no development can promise guaranteed returns. Always verify documents independently."
@@ -2093,12 +2093,12 @@ export const posts = [
   "title": "What Makes a Location Timeless Rather Than Just Trending?",
   "excerpt": "A practical guide by Touchwood Lifespaces",
   "tag": "Igatpuri",
-  "image": "/images/blog/droneshot1.jpg",
+  "image": "/images/blog/plots-for-investment.jpg",
   "read": 3,
   "body": [
    {
-    "img": "/images/blog/droneshot1.jpg",
-    "alt": "Aerial view of Touchwood Bliss and the green hills of Igatpuri"
+    "img": "/images/photos/naturesyde/4.jpg",
+    "alt": ""
    },
    {
     "p": "A practical guide by Touchwood Lifespaces"
@@ -2116,8 +2116,8 @@ export const posts = [
     "p": "A trending location is driven by attention. A timeless location is driven by fundamentals. Attention is loud but temporary, while fundamentals such as landscape, access and legal clarity quietly compound for decades."
    },
    {
-    "img": "/images/blog/best-nature-stay.jpg",
-    "alt": "Nature-inspired retreat set amid green hills in Igatpuri"
+    "img": "/images/photos/greensyde/3.jpg",
+    "alt": ""
    },
    {
     "h2": "6 Signs of a Timeless Location"
@@ -2145,8 +2145,8 @@ export const posts = [
     "p": "People will always want to escape city stress. Wellness, family time and slower living are needs, not trends, and they support demand through every market cycle."
    },
    {
-    "img": "/images/blog/naturefirst.jpg",
-    "alt": "Mountain and greenery view in Igatpuri"
+    "img": "/images/photos/hillsyde/2.jpg",
+    "alt": ""
    },
    {
     "h3": "Limited supply of good land"
@@ -2167,8 +2167,8 @@ export const posts = [
     "p": "Resorts, cafes, wellness centres, roads and neighbours create a living place. Real activity on the ground matters more than a glossy brochure."
    },
    {
-    "img": "/images/blog/rootscafe.jpg",
-    "alt": "Roots Cafe lounge among greenery near Igatpuri"
+    "img": "/images/photos/valleysyde/1.jpg",
+    "alt": ""
    },
    {
     "h2": "Why Igatpuri Passes the Timeless Test"
@@ -2188,8 +2188,8 @@ export const posts = [
     "p": "At Touchwood Lifespaces, projects are planned with the land first: gated layouts, clear NA titles and designs that respect the surroundings. That approach is what turns a good view into a good long-term asset."
    },
    {
-    "img": "/images/blog/amorastay.jpg",
-    "alt": "Villa with pool and mountain views at Touchwood Bliss, Igatpuri"
+    "img": "/images/photos/greensyde/5.jpg",
+    "alt": ""
    },
    {
     "p": "Explore our ongoing projects, read why Igatpuri stands out, or see our guide to NA plots near Mumbai."
@@ -2277,8 +2277,8 @@ export const posts = [
     "p": "Locations near Bhavali Dam, along the Mumbai-Agra Highway, and around Pimplad and Vilholi are often mentioned by buyers exploring these options."
    },
    {
-    "img": "/images/blog/villas-near-nashik.jpg",
-    "alt": "Mountain view villas near Igatpuri and Nashik"
+    "img": "/images/photos/naturesyde/1.jpg",
+    "alt": ""
    },
    {
     "img": "/images/blog/pimplad2.jpg",
@@ -2326,16 +2326,16 @@ export const posts = [
     "p": "If you are planning to build later, look for a plot in an approved layout with clear documentation, so the construction phase goes smoothly."
    },
    {
-    "img": "/images/blog/bunglows-near-nashik.jpg",
-    "alt": "Bungalows near Nashik by Touchwood Lifespaces"
+    "img": "/images/blog/naturesyde2.jpg",
+    "alt": ""
    },
    {
-    "img": "/images/blog/farmvillas-nashik.jpg",
-    "alt": "Farm villas in Igatpuri"
+    "img": "/images/blog/monsoon1.jpg",
+    "alt": ""
    },
    {
-    "img": "/images/blog/tent-house.jpg",
-    "alt": "Nature stay at Touchwood Bliss, Igatpuri"
+    "img": "/images/blog/best-plots-igatpuri.jpg",
+    "alt": ""
    },
    {
     "h2": "Investment Potential"
@@ -3835,15 +3835,15 @@ export const posts = [
     "p": "Opportunities like these don’t last forever. With the demand for nature-inspired living rising rapidly, the best time to invest in Best N/A plots near Nashik is NOW. Let’s turn your dream of land ownership into a beautiful reality. Call us today to book a site visit and witness the future of investment firsthand. Your home in nature, your wealth in growth, your peace of mind – all begin here at Touchwood Lifespaces."
    },
    {
-    "img": "/images/blog/farmvillas-nashik.jpg",
+    "img": "/images/blog/naplotsnashik.jpg",
     "alt": ""
    },
    {
-    "img": "/images/blog/glamping-tents.jpg",
+    "img": "/images/blog/hillsydeplot.jpg",
     "alt": ""
    },
    {
-    "img": "/images/blog/bunglows-near-nashik.jpg",
+    "img": "/images/blog/natureroi.jpg",
     "alt": ""
    }
   ]
@@ -3966,15 +3966,15 @@ export const posts = [
     "p": "Unlike crowded city apartments, owning a nature-rich plot ensures a peaceful, rejuvenating lifestyle while your investment multiplies."
    },
    {
-    "img": "/images/blog/farmvillas-nashik.jpg",
+    "img": "/images/blog/pimplad.jpg",
     "alt": ""
    },
    {
-    "img": "/images/blog/glamping-tents.jpg",
+    "img": "/images/blog/na-plots-near-nashik.jpg",
     "alt": ""
    },
    {
-    "img": "/images/blog/bunglows-near-nashik.jpg",
+    "img": "/images/blog/web-banner.jpg",
     "alt": ""
    }
   ]
@@ -4070,15 +4070,15 @@ export const posts = [
     "p": "Step into a world where your investment grows alongside your dreams. With limited plots available, the time to act is now. Be part of a community that understands the true value of smart investments and smarter living."
    },
    {
-    "img": "/images/blog/farmvillas-nashik.jpg",
+    "img": "/images/blog/naturesyde3.jpg",
     "alt": ""
    },
    {
-    "img": "/images/blog/glamping-tents.jpg",
+    "img": "/images/blog/invest-earn.jpg",
     "alt": ""
    },
    {
-    "img": "/images/blog/bunglows-near-nashik.jpg",
+    "img": "/images/blog/smart-investment-near-mumbai.jpg",
     "alt": ""
    }
   ]
@@ -4104,7 +4104,7 @@ export const posts = [
     "p": "Igatpuri’s location along the Mumbai-Nashik corridor makes it highly accessible for weekend travelers, nature enthusiasts, and those seeking a second home. With infrastructure projects like the Samruddhi Mahamarg boosting regional connectivity, the area’s real estate market is set to flourish. For investors, this means a window of opportunity to secure properties at competitive rates before prices surge."
    },
    {
-    "img": "/images/blog/natureret.jpg",
+    "img": "/images/blog/paradise.jpg",
     "alt": ""
    },
    {
@@ -4153,15 +4153,15 @@ export const posts = [
     "p": "SThe promise of Hillsyde lies in its ability to transform your investment into a lifelong asset. Whether you’re looking to build your dream home or diversify your portfolio, this is the opportunity you’ve been waiting for. Visit www.touchwoodlifespaces.com to explore more about Hillsyde, Igatpuri, and start your journey towards a prosperous future amidst nature. Don’t miss out on owning a piece of this serene paradise"
    },
    {
-    "img": "/images/blog/farmvillas-nashik.jpg",
+    "img": "/images/blog/pimplad2.jpg",
     "alt": ""
    },
    {
-    "img": "/images/blog/glamping-tents.jpg",
+    "img": "/images/blog/countrysyde.jpg",
     "alt": ""
    },
    {
-    "img": "/images/blog/bunglows-near-nashik.jpg",
+    "img": "/images/blog/na-plots-igatpuri-offers.jpg",
     "alt": ""
    }
   ]
@@ -4171,22 +4171,22 @@ export const posts = [
   "title": "Weekend Homes in Igatpuri by Touchwood Lifespaces",
   "excerpt": "Escape the city chaos and embrace tranquility with a weekend home in Igatpuri, nestled in the Sahyadri ranges. Known for its lush greenery, serene waterfalls, and proximity to Mumbai and Nashik,…",
   "tag": "Igatpuri",
-  "image": "/images/blog/villas-near-nashik.jpg",
+  "image": "/images/blog/pimplad3.jpg",
   "read": 2,
   "body": [
    {
     "p": "Escape the city chaos and embrace tranquility with a weekend home in Igatpuri, nestled in the Sahyadri ranges. Known for its lush greenery, serene waterfalls, and proximity to Mumbai and Nashik, Igatpuri offers an ideal blend of natural beauty and investment potential. Touchwood Lifespaces brings you thoughtfully designed weekend homes that redefine serene living while promising excellent returns."
    },
    {
-    "img": "/images/blog/villas-near-nashik.jpg",
+    "img": "/images/blog/best-resort-plots-in-nashik.jpg",
     "alt": ""
    },
    {
-    "img": "/images/blog/tent-house.jpg",
+    "img": "/images/blog/plots-for-investment.jpg",
     "alt": ""
    },
    {
-    "img": "/images/blog/farmvillas-nashik.jpg",
+    "img": "/images/photos/naturesyde/4.jpg",
     "alt": ""
    },
    {
@@ -4410,7 +4410,7 @@ export const posts = [
   "title": "Top 5 nature inspired properties in Igatpuri",
   "excerpt": "In the heart of the Western Ghats lies Igatpuri,this quiet town, famous for its lush flora, misty hills, and serene lakes, has been slowly coming closer to Mumbai. Igatpuri is gradually becoming the…",
   "tag": "Igatpuri",
-  "image": "/images/blog/villas-near-nashik.jpg",
+  "image": "/images/photos/greensyde/3.jpg",
   "read": 4,
   "body": [
    {
@@ -4420,16 +4420,16 @@ export const posts = [
     "p": "In the heart of the Western Ghats lies Igatpuri,this quiet town, famous for its lush flora, misty hills, and serene lakes, has been slowly coming closer to Mumbai. Igatpuri is gradually becoming the most sought-after destination for nature-driven houses with immense potential returns. Even Touchwood Lifespace will offer an array of premium real estate choices, so that your second home in this scenic region of Mumbai is not only a oasis, but also a profitable investment."
    },
    {
-    "img": "/images/blog/villas-near-nashik.jpg",
-    "alt": "villas_near_nashik"
+    "img": "/images/photos/hillsyde/2.jpg",
+    "alt": ""
    },
    {
-    "img": "/images/blog/tent-house.jpg",
-    "alt": "tent-house"
+    "img": "/images/photos/valleysyde/1.jpg",
+    "alt": ""
    },
    {
-    "img": "/images/blog/farmvillas-nashik.jpg",
-    "alt": "farmvillas_nashik"
+    "img": "/images/photos/greensyde/5.jpg",
+    "alt": ""
    },
    {
     "h2": "Why you should choose Igatpuri?"
@@ -4492,16 +4492,16 @@ export const posts = [
     "p": "Our plots are located precisely to give the best of both worlds: metropolitan convenience and natural tranquility. This is ideal for all those who wish to live in a big and beautiful bungalow. Key features include plots that are large, suitable for larger cottages. All locations offer easy access to Mumbai.High demand for the bespoke homes assures great returns on investment."
    },
    {
-    "img": "/images/blog/villas-near-nashik.jpg",
-    "alt": "villas_near_nashik"
+    "img": "/images/photos/naturesyde/1.jpg",
+    "alt": ""
    },
    {
-    "img": "/images/blog/tent-house.jpg",
-    "alt": "tent-house"
+    "img": "/images/blog/naturesyde2.jpg",
+    "alt": ""
    },
    {
-    "img": "/images/blog/farmvillas-nashik.jpg",
-    "alt": "farmvillas_nashik"
+    "img": "/images/blog/monsoon1.jpg",
+    "alt": ""
    },
    {
     "h2": "Why Touchwood Lifespaces?"
@@ -4537,16 +4537,16 @@ export const posts = [
     "p": "Get serene, luxurious, and high-return properties with Touchwood Lifespace in Igatpuri, which is truly inspired by nature. Be it a luxurious villa, a beautiful bungalow, or a prime plot to build your dream home, we have the perfect property for you. Our expertise in the field of quality commitment and fully comprehensive services make your investment enjoyable and profitable."
    },
    {
-    "img": "/images/blog/farmvillas-nashik.jpg",
-    "alt": "farmvillas_nashik"
+    "img": "/images/blog/pimplad4.jpg",
+    "alt": ""
    },
    {
-    "img": "/images/blog/glamping-tents.jpg",
-    "alt": "glamping-tents"
+    "img": "/images/blog/best-plots-igatpuri.jpg",
+    "alt": ""
    },
    {
-    "img": "/images/blog/bunglows-near-nashik.jpg",
-    "alt": "bunglows_near_nashik"
+    "img": "/images/blog/naplotsnashik.jpg",
+    "alt": ""
    }
   ]
  }

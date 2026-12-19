@@ -45,7 +45,7 @@ export default function Home() {
               <img src="/images/photos/naturesyde/2.jpg" alt="Open land and hills at Naturesyde, Nashik" data-parallax="0.06" />
             </figure>
             <figure className="pm-small reveal-img" data-reveal style={{ "--rd": "200ms" }}>
-              <img src="/images/photos/mountainsyde/2.jpg" alt="Mountainsyde villas and pool at Touchwood Bliss" />
+              <img src="/images/photos/greensyde/2.jpg" alt="Open NA plot land at Greensyde, Pimplad" />
             </figure>
             <p className="pm-cap" data-reveal>Naturesyde · Raigadnagar, Nashik</p>
           </div>
@@ -65,7 +65,7 @@ export default function Home() {
               <h2>Eleven places, <em>each with its own element</em></h2>
             </div>
             <p className="head-aside" data-reveal>
-              Hill, river, farm, meadow, forest, lake. Hover a name to see the place, or open it for the full story.
+              Hill, river, farm, meadow, forest, lake. Choose a category to see its projects.
             </p>
           </div>
           <ProjectShowcase />

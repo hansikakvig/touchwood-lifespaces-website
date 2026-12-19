@@ -35,7 +35,7 @@ export default async function Projects({ searchParams }) {
         eyebrow="Our projects"
         title={<>Eleven projects, <em>one</em> element of nature each</>}
         text="Completed retreats at Touchwood Bliss, ongoing villa and plot communities across Igatpuri and Nashik, and four new projects on the way."
-        image="/images/photos/farmsyde/1.jpg"
+        image="/images/photos/naturesyde/4.jpg"
         crumbs={[["Projects"]]}
       />
       <section className="section">

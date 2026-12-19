@@ -25,7 +25,7 @@ export default function Invest() {
     <>
       <PageHero eyebrow="Smart investment" title={<>Land that <em>grows</em> with you</>} text="NA plots and resort homes in Nashik and Igatpuri: a retreat for you, and a steady asset for your family." image="/images/photos/greensyde/1.jpg" crumbs={[["Invest"]]} />
       <Block id="nashik" data={invest.nashik} image="/images/photos/naturesyde/3.jpg" />
-      <Block id="mumbai" data={invest.mumbai} image="/images/photos/mountainsyde/1.jpg" flip white />
+      <Block id="mumbai" data={invest.mumbai} image="/images/photos/hillsyde/2.jpg" flip white />
       <section className="section">
         <div className="container">
           <SectionHead eyebrow="Why land" title={<>Why NA plots <em>make sense</em></>} />

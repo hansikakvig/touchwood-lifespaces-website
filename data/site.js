@@ -401,10 +401,10 @@ export const photos = (slug) =>
 export const cover = (slug) => `/images/photos/${slug}/1.jpg`;
 
 export const heroSlides = [
-  { src: "/images/photos/hillnest/1.jpg", title: "Hillnest", place: "Bhavali Dam Road, Igatpuri", note: "18 resort villas · Bliss 3.0", href: "/hillnest" },
   { src: "/images/photos/naturesyde/4.jpg", title: "Naturesyde", place: "Raigadnagar, Nashik", note: "20-acre NA plot layout", href: "/naturesyde" },
-  { src: "/images/photos/mountainsyde/1.jpg", title: "Mountainsyde", place: "Touchwood Bliss, Igatpuri", note: "Courtyard mountain villas", href: "/projects/mountainsyde" },
   { src: "/images/photos/greensyde/1.jpg", title: "Greensyde", place: "Pimplad, Nashik", note: "NA plots near Sinhasth Road", href: "/projects/greensyde" },
+  { src: "/images/photos/hillsyde/1.jpg", title: "Hillsyde", place: "Near Shagun Waterpark, Igatpuri", note: "Hill-facing bungalows, 800 m from the highway", href: "/projects/hillsyde" },
+  { src: "/images/photos/hillnest/1.jpg", title: "Hillnest", place: "Bhavali Dam Road, Igatpuri", note: "18 resort villas · Bliss 3.0", href: "/hillnest" },
 ]
 
 export const attractions = [

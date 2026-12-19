@@ -10,7 +10,7 @@ export default function About() {
       <section className="section">
         <div className="container grid-2">
           <div className="img-reveal" data-reveal style={{ aspectRatio: "4/5" }}>
-            <img src="/images/photos/farmsyde/1.jpg" alt="Farmsyde at sunset" />
+            <img src="/images/photos/farmsyde/2.jpg" alt="Farmsyde at sunset" />
           </div>
           <div>
             <SectionHead eyebrow="Vision" title={company.vision} />

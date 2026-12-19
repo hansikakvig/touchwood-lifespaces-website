@@ -97,8 +97,8 @@ export function CTA({
         <h2>{title}</h2>
         <p>{text}</p>
         <div className="btn-row center">
-          <Link href="/contact" className="btn btn-ivory">Book a site visit</Link>
-          <a href="tel:+917030060922" className="btn btn-glass">Call +91 7030060922</a>
+          <Link href="/contact" className="btn btn-ivory" data-magnetic>Book a site visit</Link>
+          <a href="tel:+917030060922" className="btn btn-glass" data-magnetic>Call +91 7030060922</a>
         </div>
       </div>
     </section>

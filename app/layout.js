@@ -2,6 +2,8 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import RevealObserver from "@/components/RevealObserver";
+import Motion from "@/components/Motion";
+import Preloader from "@/components/Preloader";
 
 export const metadata = {
   title: {
@@ -21,10 +23,12 @@ export default function RootLayout({ children }) {
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
       </head>
       <body>
+        <Preloader />
         <Header />
         <main>{children}</main>
         <Footer />
         <RevealObserver />
+        <Motion />
       </body>
     </html>
   );

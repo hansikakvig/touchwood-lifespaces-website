@@ -2,8 +2,6 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import RevealObserver from "@/components/RevealObserver";
-import Motion from "@/components/Motion";
-import Preloader from "@/components/Preloader";
 
 export const metadata = {
   title: {
@@ -17,18 +15,16 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
         {/* Enables scroll animations only when JavaScript runs */}
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
       </head>
       <body>
-        <Preloader />
         <Header />
         <main>{children}</main>
         <Footer />
         <RevealObserver />
-        <Motion />
       </body>
     </html>
   );

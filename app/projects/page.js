@@ -1,0 +1,83 @@
+import Link from "next/link";
+import { CTA, PageHero, ProjectCard } from "@/components/ui";
+import { projects } from "@/data/site";
+
+export const metadata = { title: "Projects" };
+
+const tabs = [
+  ["all", "All"],
+  ["ongoing", "Ongoing"],
+  ["completed", "Completed"],
+  ["upcoming", "Upcoming"],
+];
+const typeLabel = { plots: "NA plots", villas: "Villas & bungalows", resort: "Resort stays" };
+
+export default async function Projects({ searchParams }) {
+  const sp = (await searchParams) || {};
+  const status = sp.status || "all";
+  const type = sp.type;
+  const location = sp.location;
+  let list = projects;
+  if (status !== "all") list = list.filter((p) => p.status === status);
+  if (type) list = list.filter((p) => p.type === type);
+  if (location) list = list.filter((p) => (location === "nashik" ? /nashik/i.test(p.location) : !/nashik/i.test(p.location)));
+  const showNaturesyde = (!type || type === "plots") && (!location || location === "nashik") && (status === "all" || status === "ongoing");
+  const keep = (k) => {
+    const q = new URLSearchParams();
+    if (k !== "all") q.set("status", k);
+    if (type) q.set("type", type);
+    if (location) q.set("location", location);
+    return `/projects${q.toString() ? "?" + q : ""}`;
+  };
+  return (
+    <>
+      <PageHero
+        eyebrow="Our projects"
+        title={<>Eleven projects, <em>one</em> element of nature each</>}
+        text="Completed retreats at Touchwood Bliss, ongoing villa and plot communities across Igatpuri and Nashik, and four new projects on the way."
+        image="/images/photos/farmsyde/2.jpg"
+        crumbs={[["Projects"]]}
+      />
+      <section className="section">
+        <div className="container">
+          <div className="filter-row">
+            <div className="tabs">
+              {tabs.map(([k, l]) => (
+                <Link key={k} href={keep(k)} className={status === k ? "on" : ""} scroll={false}>{l}</Link>
+              ))}
+            </div>
+            {(type || location) && (
+              <p className="small">
+                Showing {type ? typeLabel[type] : "all types"} in {location ? location[0].toUpperCase() + location.slice(1) : "all locations"} ·{" "}
+                <Link href="/projects" className="link-arrow">Clear</Link>
+              </p>
+            )}
+          </div>
+          <div className="grid-3">
+            {list.map((p, i) => (
+              <div key={p.slug} className="fade-up" style={{ animationDelay: `${i * 70}ms` }}>
+                <ProjectCard p={p} />
+              </div>
+            ))}
+            {showNaturesyde && (
+              <Link href="/naturesyde" className="pcard fade-up">
+                <div className="pcard-img">
+                  <img src="/images/photos/naturesyde/1.jpg" alt="Naturesyde, Nashik" loading="lazy" />
+                  <span className="tag tag-ongoing">NA plots</span>
+                </div>
+                <div className="pcard-body">
+                  <div><h3>Naturesyde</h3><p className="pcard-tag">20 acres beside a forest hill</p></div>
+                  <p className="pcard-meta"><span>Raigadnagar, Nashik</span><span>100 m to highway</span></p>
+                </div>
+              </Link>
+            )}
+          </div>
+          {list.length === 0 && !showNaturesyde && (
+            <p className="muted">No projects match that search yet. <Link href="/contact" className="link-arrow">Tell us what you need</Link></p>
+          )}
+        </div>
+      </section>
+      <CTA />
+    </>
+  );
+}

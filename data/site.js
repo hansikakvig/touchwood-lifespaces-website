@@ -388,30 +388,8 @@ export const faqs = [
   { q: "Which villa plots give the best long-term returns?", a: "Plots in upcoming locations close to nature, which can also bring rental income." },
 ];
 
-export const posts = [
-  ["nature-surrounded-homes-near-nashik", "Where can I find nature-surrounded homes near Nashik?", "NA plots, mountain-view plots and farmhouse options near Nashik.", "Nashik"],
-  ["na-plots-near-mumbai-for-dream-home", "Where can I buy NA plots near Mumbai for my dream home?", "NA plots near Mumbai for bungalows and weekend homes.", "Mumbai"],
-  ["why-choose-touchwood-lifespaces-in-igatpuri", "Why choose Touchwood Lifespaces for your property in Igatpuri?", "Why buyers choose us for property in Igatpuri.", "Company"],
-  ["luxury-villas-for-sale-in-igatpuri-hillnest", "Looking to buy a villa in Igatpuri? Discover Hillnest", "Hillnest's gated community of 18 resort villas.", "Hillnest"],
-  ["mountain-view-villas-in-igatpuri-hillnest", "Wake up to mountain views at Hillnest Igatpuri", "Mountain-view villa living at Hillnest.", "Hillnest"],
-  ["build-dream-bungalow-on-na-plot-nashik", "Building your dream bungalow on an NA plot", "A five-step roadmap from choosing a plot to moving in.", "Guide"],
-  ["mistakes-to-avoid-when-buying-plots-near-nashik", "5 mistakes to avoid when buying plots near Nashik", "Common mistakes, such as skipping legal checks.", "Guide"],
-  ["a-plot-today-a-home-tomorrow", "A plot today, a home designed around your dreams tomorrow", "Why a plot is the first step to a custom home.", "Living"],
-  ["what-can-you-build-on-an-na-plot-in-igatpuri", "What can you really build on an NA plot in Igatpuri?", "Building options and the rules to check.", "Guide"],
-  ["the-freedom-of-owning-land", "The freedom of owning land", "Privacy and long-term value of owning land.", "Living"],
-  ["the-infrastructure-you-dont-see", "The infrastructure you don't see", "Hidden infrastructure layers to check before you buy.", "Guide"],
-  ["timeless-locations", "What makes a location timeless rather than trending?", "Signs of a lasting location, applied to Igatpuri.", "Igatpuri"],
-  ["buying-na-plots-igatpuri-nashik", "Buying NA plots in Igatpuri and Nashik: a practical guide", "What to check before buying land.", "Guide"],
-  ["na-plots-vs-other-investments", "Why NA plots beat other investments", "Land compared with fixed deposits, gold and stocks.", "Investment"],
-  ["why-invest-near-nashik-2026", "Why investing near Nashik is the best decision in 2026", "Nashik's growth as an investment market.", "Nashik"],
-  ["nature-plus-roi", "Nature + ROI: why nature-integrated projects deliver better value", "Emotional and financial returns from nature-integrated plots.", "Investment"],
-  ["plot-vs-flat", "Plot vs. flat: what's the smarter buy?", "Comparing plots with flats.", "Investment"],
-  ["top-10-benefits-of-owning-an-na-plot", "Top 10 benefits of owning an NA plot", "The benefits of owning an NA plot with Touchwood.", "Investment"],
-  ["greensyde-smart-investment", "Greensyde, Pimplad: the smart investment", "The Greensyde project in Pimplad.", "Projects"],
-  ["why-hillsyde-is-a-goldmine", "Why Hillsyde, Igatpuri is a goldmine for investors", "The Hillsyde project in Igatpuri.", "Projects"],
-  ["weekend-homes-in-igatpuri", "Weekend homes in Igatpuri", "Nature-inspired weekend homes in Igatpuri.", "Living"],
-  ["owning-resort-plots-in-igatpuri", "Owning resort plots in Igatpuri", "Resort plots as a getaway and an investment.", "Investment"],
-].map(([slug, title, excerpt, tag]) => ({ slug, title, excerpt, tag }));
+// Full journal articles live in data/blog.js.
+export { posts } from "./blog";
 
 // Photos from the current website, in public/images/photos/<slug>/1.jpg, 2.jpg ...
 export const photoCount = {

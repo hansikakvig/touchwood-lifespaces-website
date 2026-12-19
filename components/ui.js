@@ -8,7 +8,7 @@ export function Eyebrow({ children, light }) {
 // Full-bleed photo header for inner pages.
 export function PageHero({ eyebrow, title, text, image, logo, crumbs = [] }) {
   return (
-    <section className="page-hero">
+    <section className="page-hero" data-hero>
       <div className="page-hero-bg" style={{ backgroundImage: `url(${image})` }} />
       <div className="hero-shade" />
       <div className="container page-hero-inner">

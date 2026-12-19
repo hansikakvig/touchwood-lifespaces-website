@@ -21,7 +21,34 @@ export default function RevealObserver() {
       { threshold: 0.15, rootMargin: "0px 0px -40px 0px" }
     );
     els.forEach((el) => io.observe(el));
-    return () => io.disconnect();
+
+    // Gentle parallax: images marked data-parallax drift a little as the page scrolls.
+    const still = window.matchMedia("(prefers-reduced-motion: reduce), (max-width: 760px)").matches;
+    const layers = still ? [] : Array.from(document.querySelectorAll("[data-parallax]"));
+    let raf = 0;
+    const update = () => {
+      raf = 0;
+      const vh = window.innerHeight;
+      layers.forEach((el) => {
+        const r = el.parentElement.getBoundingClientRect();
+        if (r.bottom < -100 || r.top > vh + 100) return;
+        const k = parseFloat(el.dataset.parallax) || 0.06;
+        const y = (r.top + r.height / 2 - vh / 2) * -k;
+        el.style.transform = `translate3d(0, ${y.toFixed(1)}px, 0) scale(1.12)`;
+      });
+    };
+    const onScroll = () => { if (!raf) raf = requestAnimationFrame(update); };
+    if (layers.length) {
+      update();
+      window.addEventListener("scroll", onScroll, { passive: true });
+      window.addEventListener("resize", onScroll);
+    }
+    return () => {
+      io.disconnect();
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+      if (raf) cancelAnimationFrame(raf);
+    };
   }, [path]);
   return null;
 }

@@ -1,97 +1,65 @@
 "use client";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { heroSlides } from "@/data/site";
 
+const DURATION = 7000;
+
+// Full-screen hero: real project photos crossfade with a slow zoom.
+// The project index at the bottom shows which project is on screen and lets visitors jump to it.
 export default function HeroSlider() {
   const [i, setI] = useState(0);
   const n = heroSlides.length;
   useEffect(() => {
-    const t = setInterval(() => setI((x) => (x + 1) % n), 6500);
-    return () => clearInterval(t);
+    const t = setTimeout(() => setI((x) => (x + 1) % n), DURATION);
+    return () => clearTimeout(t);
   }, [i, n]);
-  const s = heroSlides[i];
 
   return (
-    <section className="hero">
-      <div className="hero-media">
-        {heroSlides.map((sl, k) => (
-          <div key={sl.src} className={`hero-bg ${k === i ? "on" : ""}`} style={{ backgroundImage: `url(${sl.src})` }} />
+    <section className="xhero" data-hero>
+      {heroSlides.map((s, k) => (
+        <div key={s.src} className={`xhero-bg ${k === i ? "on" : ""}`} aria-hidden>
+          <img src={s.src} alt="" fetchPriority={k === 0 ? "high" : "auto"} />
+        </div>
+      ))}
+      <div className="xhero-shade" />
+
+      <div className="container xhero-inner">
+        <p className="xhero-kicker">Touchwood Lifespaces · Igatpuri &amp; Nashik</p>
+        <h1>
+          <span className="line"><span>Land and homes,</span></span>
+          <span className="line"><em>thoughtful by nature.</em></span>
+        </h1>
+        <p className="xhero-text">
+          Title-clear NA plots, resort plots and nature-inspired villas in the Sahyadris, two and a half hours from Mumbai.
+        </p>
+        <div className="xhero-cta">
+          <Link href="/projects" className="btn btn-ivory">Explore projects</Link>
+          <Link href="/contact" className="btn btn-glass">Enquire now</Link>
+        </div>
+      </div>
+
+      <div className="container xhero-index" role="tablist" aria-label="Featured projects">
+        {heroSlides.map((s, k) => (
+          <button
+            key={s.title}
+            role="tab"
+            aria-selected={k === i}
+            className={k === i ? "on" : ""}
+            onClick={() => setI(k)}
+          >
+            <span className="bar"><span style={{ animationDuration: `${DURATION}ms` }} /></span>
+            <span className="idx">0{k + 1}</span>
+            <strong>{s.title}</strong>
+            <small>{s.place}</small>
+          </button>
         ))}
-        <div className="hero-shade" />
-
-        <div className="container hero-content">
-          <p className="hero-kicker">Touchwood Lifespaces</p>
-          <h1>
-            <span className="line"><span>Peaceful living with</span></span>
-            <span className="line"><em>healthy returns</em></span>
-          </h1>
-          <p className="hero-text">Title-clear NA plots, resort plots and nature-inspired homes in Igatpuri and Nashik, near Mumbai.</p>
-        </div>
-
-        <div className="container hero-meta">
-          <Link href={s.href} className="hero-place" key={s.title}>
-            <span className="pin" aria-hidden>◉</span>
-            <span><strong>{s.title}</strong> · {s.place}</span>
-          </Link>
-          <div className="hero-arrows">
-            <span className="hero-count">{String(i + 1).padStart(2, "0")} / {String(n).padStart(2, "0")}</span>
-            <button aria-label="Previous" onClick={() => setI((i - 1 + n) % n)}>←</button>
-            <button aria-label="Next" onClick={() => setI((i + 1) % n)}>→</button>
-          </div>
-        </div>
       </div>
 
-      <div className="container">
-        <SearchBar />
-      </div>
+      <Link href={heroSlides[i].href} className="xhero-now" key={heroSlides[i].title}>
+        <span>Now showing</span>
+        {heroSlides[i].title} · {heroSlides[i].note} <i aria-hidden>↗</i>
+      </Link>
     </section>
-  );
-}
-
-function SearchBar() {
-  const router = useRouter();
-  const [location, setLocation] = useState("all");
-  const [type, setType] = useState("all");
-  const [status, setStatus] = useState("all");
-  function go(e) {
-    e.preventDefault();
-    const q = new URLSearchParams();
-    if (location !== "all") q.set("location", location);
-    if (type !== "all") q.set("type", type);
-    if (status !== "all") q.set("status", status);
-    router.push(`/projects${q.toString() ? "?" + q : ""}`);
-  }
-  return (
-    <form className="search" onSubmit={go} role="search">
-      <label>
-        <span>Location</span>
-        <select value={location} onChange={(e) => setLocation(e.target.value)}>
-          <option value="all">All locations</option>
-          <option value="igatpuri">Igatpuri</option>
-          <option value="nashik">Nashik</option>
-        </select>
-      </label>
-      <label>
-        <span>Property type</span>
-        <select value={type} onChange={(e) => setType(e.target.value)}>
-          <option value="all">All types</option>
-          <option value="plots">NA plots</option>
-          <option value="villas">Villas &amp; bungalows</option>
-          <option value="resort">Resort stays</option>
-        </select>
-      </label>
-      <label>
-        <span>Status</span>
-        <select value={status} onChange={(e) => setStatus(e.target.value)}>
-          <option value="all">Any status</option>
-          <option value="ongoing">Ongoing</option>
-          <option value="completed">Completed</option>
-          <option value="upcoming">Upcoming</option>
-        </select>
-      </label>
-      <button type="submit" className="btn btn-forest">Find property</button>
-    </form>
   );
 }

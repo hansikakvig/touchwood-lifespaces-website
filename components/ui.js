@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Honeycomb from "./Honeycomb";
 import { cover, photoCount } from "@/data/site";
 
 export function Eyebrow({ children, light }) {
@@ -43,7 +42,7 @@ const statusLabel = { completed: "Completed", ongoing: "Ongoing", upcoming: "Com
 export function ProjectCard({ p }) {
   return (
     <Link href={`/projects/${p.slug}`} className="pcard">
-      <div className="pcard-img hex">
+      <div className="pcard-img">
         <img src={cover(p.slug)} alt={`${p.name}, ${p.location}`} loading="lazy" />
         <span className={`tag tag-${p.status}`}>{statusLabel[p.status]}</span>
         <span className="pcard-arrow" aria-hidden>↗</span>
@@ -76,11 +75,13 @@ export function Gallery({ slug, name }) {
   const n = photoCount[slug] || 0;
   if (n < 2) return null;
   return (
-    <Honeycomb
-      cols={n <= 4 ? n : 3}
-      className={n <= 4 ? "hc-narrow" : ""}
-      items={Array.from({ length: n }, (_, i) => ({ img: `/images/photos/${slug}/${i + 1}.jpg`, alt: `${name} photo ${i + 1}` }))}
-    />
+    <div className={`gallery g${Math.min(n, 5)}`}>
+      {Array.from({ length: n }, (_, i) => (
+        <figure key={i} data-reveal style={{ "--rd": `${i * 80}ms` }}>
+          <img src={`/images/photos/${slug}/${i + 1}.jpg`} alt={`${name} photo ${i + 1}`} loading="lazy" />
+        </figure>
+      ))}
+    </div>
   );
 }
 

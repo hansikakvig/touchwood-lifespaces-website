@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Honeycomb from "@/components/Honeycomb";
 import { CTA, Gallery, PageHero, SectionHead, Stat } from "@/components/ui";
 import { hillnest, nest } from "@/data/site";
 
@@ -18,18 +17,17 @@ export default function Hillnest() {
       />
       <section className="section">
         <div className="container">
-          <Honeycomb cols={3} className="hc-narrow" items={hillnest.specs.map((s, i) => ({ value: s.value, label: s.label, tone: i % 2 ? "forest" : "sand" }))} />
+          <div className="stats stats-3">
+            {hillnest.specs.map((s, i) => <Stat key={s.label} {...s} delay={(i % 3) * 90} />)}
+          </div>
         </div>
       </section>
 
       <section className="section white">
         <div className="container grid-2">
-          <Honeycomb cols={2} gap={3} className="hc-media" items={[
-            { img: "/images/photos/hillnest/3.jpg", alt: "Hillnest layout", label: "The layout" },
-            { img: "/images/photos/hillnest/5.jpg", alt: "Central green court", label: "Green court" },
-            { value: "50%", label: "Open green space", tone: "olive" },
-            { img: "/images/photos/hillnest/4.jpg", alt: "Hillnest villa", label: "Villas" },
-          ]} />
+          <div className="img-reveal" data-reveal style={{ aspectRatio: "4/3.2" }}>
+            <img src="/images/photos/hillnest/3.jpg" alt="Hillnest aerial view" />
+          </div>
           <div>
             <SectionHead eyebrow="The layout" title={<>Villas around a <em>green heart</em></>} text="Eighteen 3 BHK villas, each with a private pool and interiors included, face a landscaped central court. Half the estate stays open and green." />
             <ul className="checks" style={{ gridTemplateColumns: "1fr" }} data-reveal>
@@ -59,7 +57,9 @@ export default function Hillnest() {
       <section className="section white">
         <div className="container">
           <SectionHead eyebrow="Amenities" title={<>Everything a resort has, <em>at home</em></>} />
-          <Honeycomb cols={6} items={hillnest.amenities.map((a, i) => ({ top: String(i + 1).padStart(2, "0"), title: a, tone: i % 3 === 1 ? "forest" : "sand" }))} />
+          <ul className="checks checks-3" data-reveal>
+            {hillnest.amenities.map((a) => <li key={a}>{a}</li>)}
+          </ul>
         </div>
       </section>
 

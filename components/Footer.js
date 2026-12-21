@@ -7,7 +7,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="container footer-grid">
         <div>
-          <Logo color height={56} />
+          <Logo height={56} />
           <p className="footer-promise">{company.promise}</p>
           <div className="social">
             {Object.entries(company.social).map(([k, v]) => (

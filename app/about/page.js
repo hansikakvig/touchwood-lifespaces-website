@@ -1,6 +1,6 @@
 import Honeycomb from "@/components/Honeycomb";
 import { CTA, PageHero, SectionHead, Stat } from "@/components/ui";
-import { company, whyUs, nest, stats } from "@/data/site";
+import { company, whyUs, stats } from "@/data/site";
 
 export const metadata = { title: "About us" };
 
@@ -43,11 +43,10 @@ export default function About() {
           </div>
         </div>
       </section>
-      <section className="section dark">
+      <section className="section stats-sec">
         <div className="container">
-          <SectionHead center light eyebrow="Recognition" title={<>The <em>NEST</em> standard</>} text="Projects that meet our standard for nature-integrated living." />
-          <div className="nest-hex" data-reveal="zoom">{nest.map((n) => <div key={n.letter} className="hex"><span>{n.letter}</span><p>{n.word}</p></div>)}</div>
-          <Honeycomb cols={4} className="hc-narrow" items={stats.map((s) => ({ value: s.value, label: s.label, tone: "forest" }))} />
+          <SectionHead eyebrow="In numbers" title={<>Twelve years of <em>thoughtful</em> land</>} />
+          <div className="stats">{stats.map((s, i) => <Stat key={s.label} {...s} delay={(i % 4) * 90} />)}</div>
         </div>
       </section>
       <CTA />

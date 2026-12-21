@@ -3,27 +3,27 @@
 /* ============ Brand tokens: logo greens + ivory ============ */
 :root {
   /* v14: Touchwood brand guidelines, calm earth + nature palette, no dark sections */
-  --forest: #5b7660;       /* forest green (guidelines) */
-  --forest-2: #6f8b73;     /* sage forest */
-  --green: #55704f;        /* moss */
-  --olive: #8e9d52;        /* muted olive, close to the logo */
-  --olive-soft: #e3e8d2;
-  --ivory: #f7f4ec;        /* ivory */
-  --ivory-2: #eee8db;      /* cream */
-  --beige: #e6dccb;        /* warm beige */
+  --forest: #3e5e46;       /* forest green (guidelines) */
+  --forest-2: #4f7058;     /* sage forest */
+  --green: #41654a;        /* moss */
+  --olive: #8fa23e;        /* muted olive, close to the logo */
+  --olive-soft: #e0e8c8;
+  --ivory: #f4efe3;        /* ivory */
+  --ivory-2: #e9e0cd;      /* cream */
+  --beige: #e3d6bf;        /* warm beige */
   --charcoal: #ece6d8;
-  --white: #fcfaf5;        /* linen white */
-  --ink: #444b41;          /* soft green-grey text, never black */
-  --muted: #7b7d70;
+  --white: #fbf8f0;        /* linen white */
+  --ink: #343a32;          /* soft green-grey text, never black */
+  --muted: #676b5f;
   --line: rgba(68, 75, 65, 0.13);
   --line-light: rgba(251, 249, 243, 0.3);
   --serif: "Playfair Display", Georgia, serif;
-  --heading: #4c6a51;
-  --accent: #8a9a4c;
+  --heading: #2f5238;
+  --accent: #7d9534;
   --clay: #a47144;         /* clay brown (guidelines) */
   --sage: #a3b1a4;
-  --mist: #e9ede3;         /* sage mist background */
-  --sand: #efe6d6;
+  --mist: #e0e7d7;         /* sage mist background */
+  --sand: #ebe1cd;
   --paper: #fcfaf5;
   --on: 252, 250, 245;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -1019,20 +1019,16 @@ a.hc-cell { cursor: pointer; }
 .j2-2 { margin-top: 0; }
 .bl-item { text-align: center; align-items: center; }
 .bl-item .zoom.hex { aspect-ratio: .866; width: 70%; border-radius: 0; }
-.land2-b { grid-template-columns: 5fr 7fr; align-items: center; gap: clamp(2rem, 5vw, 5rem); }
-.land2-b .hc-media { max-width: 640px; margin-right: 0; }
 .place { padding: clamp(5rem, 8vw, 7rem) 0; }
-.place .head-row { margin-bottom: 0; }
 .place-aside { max-width: 460px; }
 .place-aside .place-lead { margin: 0 0 1.4rem; }
-@media (max-width: 1100px) { .land2-b { grid-template-columns: 1fr; } .land2-b .hc-media { margin: 0 auto; } }
 
 
 /* ============ v14: calm light theme (brand guidelines) ============ */
 /* Sections that used to be dark are now soft sage, sand or linen.
    Inside them the "on dark" tokens flip to the soft text colour. */
-.section.dark, .showcase, .place, .ploc, .footer, .inv, .band, .cta {
-  --ivory: #444b41; --on: 68, 75, 65; --line-light: rgba(68, 75, 65, .14);
+.section.dark, .showcase, .place, .ploc, .inv, .band, .cta {
+  --ivory: #343a32; --on: 52, 58, 50; --line-light: rgba(68, 75, 65, .14);
   color: var(--ink);
 }
 .section.dark, .showcase { background: var(--mist); }
@@ -1139,3 +1135,24 @@ a.hxc:hover { border-color: var(--olive); background: var(--paper); }
 .hc-olive .hc-top, .hc-olive .hc-label { color: #3f4d33; opacity: 1; }
 .show-hex .cat-count { color: #fcfaf5; text-shadow: 0 1px 6px rgba(40,52,42,.5); }
 .show-hex strong { text-shadow: 0 1px 10px rgba(40,52,42,.4); }
+
+/* ============ v15: balanced colours, fewer hexagons ============ */
+.footer { background: var(--forest); color: rgba(251,248,240,.78); border-top: 0; }
+.footer h4 { color: #cfdca0; }
+.footer a:hover, .footer strong, .footer-promise { color: #fbf8f0; }
+.footer-bottom { border-color: rgba(251,248,240,.18); }
+.stats-sec .stats { margin-top: 2rem; }
+.stats .stat:nth-child(4n+1) { padding-left: 0; border-left: 0; }
+.stat-value { color: var(--heading); }
+.section.white { background: var(--white); }
+.pcard { background: var(--white); border: 1px solid var(--line); text-align: left; }
+.pcard:hover { transform: translateY(-6px); box-shadow: 0 24px 50px -30px rgba(47,82,56,.35); }
+.pcard-img { width: 100%; aspect-ratio: 4 / 3.1; margin: 0; }
+.pcard-img .tag { top: 1rem; left: 1rem; transform: none; }
+.pcard-img .pcard-arrow { left: auto; right: 1rem; bottom: 1rem; margin-left: 0; }
+.pcard-body { padding: 1.4rem 1.5rem 1.4rem; align-items: stretch; }
+.pcard-logo { margin: 0 0 .5rem; object-position: left; height: 40px; }
+.pcard-meta { justify-content: space-between; }
+@media (max-width: 1100px) { .stats .stat:nth-child(odd) { padding-left: 0; border-left: 0; } .stats .stat:nth-child(even) { padding-left: 1.2rem; border-left: 1px solid var(--line); } }
+.place-dist strong { color: var(--green); }
+.place .mosaic figcaption, .place figcaption { color: #fbf8f0; }

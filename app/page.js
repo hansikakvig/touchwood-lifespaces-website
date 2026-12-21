@@ -65,8 +65,8 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="container stats-hc">
-          <Honeycomb cols={4} className="hc-narrow" items={keyStats.map((k, i) => ({ value: k.value, label: k.label, tone: i % 2 ? "forest" : "white" }))} />
+        <div className="container stats stats-line">
+          {keyStats.map((s, i) => <Stat key={s.label} {...s} delay={i * 90} />)}
         </div>
       </section>
 
@@ -115,17 +115,19 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="sig-hc">
-            <Honeycomb cols={4} items={[
-              { img: "/images/photos/hillnest/5.jpg", alt: "Landscaped central green court at Hillnest", label: "Central green court" },
-              { value: "18", label: "Resort villas", tone: "forest" },
-              { img: "/images/photos/hillnest/4.jpg", alt: "A Hillnest villa", label: "3 BHK villas" },
-              { value: "50%", label: "Open green space", tone: "olive" },
-              { value: "5,000+", label: "Trees and plants", tone: "sand" },
-              { img: "/images/photos/hillnest/6.jpg", alt: "Gated entry at Hillnest", label: "Gated entry" },
-              { value: "22,000", label: "Sq. ft. central green court", tone: "forest" },
-              { img: "/images/photos/hillnest/3.jpg", alt: "Hillnest layout", label: "The layout" },
-            ]} />
+          <div className="sig-row">
+            <figure data-reveal>
+              <div className="zoom"><img src="/images/photos/hillnest/5.jpg" alt="Landscaped central green court at Hillnest" loading="lazy" /></div>
+              <figcaption>22,000 sq. ft. central green court</figcaption>
+            </figure>
+            <figure data-reveal style={{ "--rd": "120ms" }}>
+              <div className="zoom"><img src="/images/photos/hillnest/4.jpg" alt="A Hillnest villa" loading="lazy" /></div>
+              <figcaption>3 BHK villas with a private pool</figcaption>
+            </figure>
+            <figure data-reveal style={{ "--rd": "240ms" }}>
+              <div className="zoom"><img src="/images/photos/hillnest/6.jpg" alt="Gated entry at Hillnest" loading="lazy" /></div>
+              <figcaption>Gated entry with security</figcaption>
+            </figure>
           </div>
         </div>
       </section>
@@ -160,39 +162,41 @@ export default function Home() {
               </p>
               <Link href="/projects/greensyde" className="link-arrow">View Greensyde</Link>
             </div>
-            <Honeycomb cols={2} gap={3} className="hc-media" items={[
-              { img: "/images/photos/greensyde/4.jpg", alt: "Roads laid out at Greensyde, Pimplad", label: "Greensyde" },
-              { top: "Pimplad, Nashik", title: "NA plots near Sinhasth Road", tone: "olive", href: "/projects/greensyde" },
-              { top: "Igatpuri", title: "800 m from the highway", tone: "forest", href: "/projects/hillsyde" },
-              { img: "/images/photos/hillsyde/1.jpg", alt: "Hillsyde, Igatpuri", label: "Hillsyde" },
-            ]} />
+            <figure className="reveal-img l2-img2" data-reveal style={{ "--rd": "120ms" }}>
+              <img src="/images/photos/greensyde/4.jpg" alt="Roads laid out at Greensyde, Pimplad" />
+            </figure>
+            <figure className="reveal-img l2-img3" data-reveal style={{ "--rd": "240ms" }}>
+              <img src="/images/photos/hillsyde/1.jpg" alt="Hillsyde, Igatpuri" />
+              <figcaption>Hillsyde · 800 m from the highway</figcaption>
+            </figure>
           </div>
         </div>
       </section>
 
       {/* 5. Igatpuri */}
       <section className="place">
-        <div className="container">
-          <div className="head-row">
-            <div className="section-head" data-reveal>
-              <p className="eyebrow light">Location · Igatpuri</p>
-              <h2>The wellness and <em>investment capital</em> of India</h2>
-            </div>
-            <div className="place-aside" data-reveal>
-              <p className="place-lead">{igatpuri.intro}</p>
-              <Link href="/why-igatpuri" className="btn btn-ivory">Explore Igatpuri</Link>
-            </div>
+        <div className="container place-grid">
+          <div className="place-text">
+            <p className="eyebrow light" data-reveal>Location · Igatpuri</p>
+            <h2 data-reveal>The wellness and <em>investment capital</em> of India</h2>
+            <p className="place-lead" data-reveal>{igatpuri.intro}</p>
+            <ul className="place-dist">
+              {igatpuri.connectivity.map((c, i) => (
+                <li key={c.place} data-reveal style={{ "--rd": `${i * 80}ms` }}>
+                  <span>{c.place}</span><strong>{c.value}</strong>
+                </li>
+              ))}
+            </ul>
+            <Link href="/why-igatpuri" className="btn btn-ivory" data-reveal>Explore Igatpuri</Link>
           </div>
-          <Honeycomb cols={4} items={[
-            { img: attractions[0].img, alt: attractions[0].name, label: attractions[0].name, top: attractions[0].type },
-            { value: igatpuri.connectivity[0].value, label: `to ${igatpuri.connectivity[0].place}`, tone: "olive" },
-            { img: attractions[1].img, alt: attractions[1].name, label: attractions[1].name, top: attractions[1].type },
-            { value: igatpuri.connectivity[1].value, label: `to ${igatpuri.connectivity[1].place}`, tone: "forest" },
-            { value: igatpuri.connectivity[2].value, label: `to ${igatpuri.connectivity[2].place}`, tone: "forest" },
-            { img: attractions[2].img, alt: attractions[2].name, label: attractions[2].name, top: attractions[2].type },
-            { value: igatpuri.connectivity[3].value, label: `to ${igatpuri.connectivity[3].place}`, tone: "olive" },
-            { img: attractions[3].img, alt: attractions[3].name, label: attractions[3].name, top: attractions[3].type },
-          ]} />
+          <div className="place-media">
+            {[attractions[0], attractions[1], attractions[2], attractions[3]].map((a, i) => (
+              <figure key={a.name} className={`pl pl-${i + 1}`} data-reveal style={{ "--rd": `${i * 110}ms` }}>
+                <img src={a.img} alt={a.name} loading="lazy" />
+                <figcaption><small>{a.type}</small>{a.name}</figcaption>
+              </figure>
+            ))}
+          </div>
         </div>
       </section>
 

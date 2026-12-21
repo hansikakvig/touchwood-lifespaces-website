@@ -70,7 +70,7 @@ export default async function Projects({ searchParams }) {
             ))}
             {showNaturesyde && (
               <Link href="/naturesyde" className="pcard fade-up">
-                <div className="pcard-img hex">
+                <div className="pcard-img">
                   <img src="/images/photos/naturesyde/1.jpg" alt="Naturesyde, Nashik" loading="lazy" />
                   <span className="tag tag-ongoing">NA plots</span>
                 </div>

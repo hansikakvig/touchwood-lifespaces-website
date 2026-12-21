@@ -41,20 +41,27 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="hexes">
-            <HexLine className="hx-line1" />
-            <HexLine className="hx-line2" />
-            <figure className="hex hx-main" data-reveal="zoom">
-              <img src="/images/photos/naturesyde/2.jpg" alt="Open land and hills at Naturesyde, Nashik" />
-            </figure>
-            <figure className="hex hx-b" data-reveal="zoom" style={{ "--rd": "150ms" }}>
-              <img src="/images/photos/greensyde/2.jpg" alt="Open NA plot land at Greensyde, Pimplad" />
-            </figure>
-            <figure className="hex hx-c" data-reveal="zoom" style={{ "--rd": "300ms" }}>
-              <img src="/images/photos/hillsyde/1.jpg" alt="Hillsyde, Igatpuri" />
-            </figure>
-            <span className="hex hx-solid" aria-hidden><img src="/images/logo-mark.png" alt="" /></span>
-            <p className="pm-cap" data-reveal>Naturesyde · Greensyde · Hillsyde</p>
+          <div className="hc hc-2">
+            <div className="hc-row">
+              <figure className="hex hc-cell hc-img" data-reveal="zoom">
+                <img src="/images/photos/naturesyde/2.jpg" alt="Open land and hills at Naturesyde, Nashik" />
+                <figcaption>Naturesyde</figcaption>
+              </figure>
+              <figure className="hex hc-cell hc-img" data-reveal="zoom" style={{ "--rd": "120ms" }}>
+                <img src="/images/photos/greensyde/2.jpg" alt="Open NA plot land at Greensyde, Pimplad" />
+                <figcaption>Greensyde</figcaption>
+              </figure>
+            </div>
+            <div className="hc-row">
+              <figure className="hex hc-cell hc-img" data-reveal="zoom" style={{ "--rd": "240ms" }}>
+                <img src="/images/photos/hillsyde/1.jpg" alt="Hillsyde, Igatpuri" />
+                <figcaption>Hillsyde</figcaption>
+              </figure>
+              <div className="hex hc-cell hc-logo" data-reveal="zoom" style={{ "--rd": "360ms" }}>
+                <img src="/images/logo-mark.png" alt="" />
+                <span>Thoughtful by nature</span>
+              </div>
+            </div>
           </div>
         </div>
 
@@ -193,25 +200,46 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 6. Why Touchwood + NEST */}
+      {/* 6. Why Touchwood */}
       <section className="section why2">
-        <div className="container why2-grid">
-          <div className="why2-side">
-            <p className="eyebrow" data-reveal>Why Touchwood</p>
-            <h2 data-reveal>Built on trust, <em>designed by nature</em></h2>
-            <p className="muted" data-reveal style={{ marginTop: "1.4rem" }}>
-              Twelve years, 25+ completed projects and 1,200+ happy clients across Igatpuri and Nashik.
-            </p>
-            <Link href="/about#why-us" className="link-arrow" data-reveal style={{ marginTop: "1.6rem" }}>All eight reasons</Link>
+        <div className="container">
+          <div className="head-row">
+            <div className="section-head" data-reveal>
+              <p className="eyebrow">Why Touchwood</p>
+              <h2>Built on trust, <em>designed by nature</em></h2>
+            </div>
+            <Link href="/about#why-us" className="link-arrow" data-reveal>All eight reasons</Link>
           </div>
-          <ol className="why2-list">
-            {whyUs.slice(0, 6).map((w, i) => (
-              <li key={w.title} data-reveal style={{ "--rd": `${(i % 2) * 80}ms` }}>
-                <span>0{i + 1}</span>
-                <div><h3>{w.title}</h3><p>{w.text}</p></div>
-              </li>
-            ))}
-          </ol>
+          <div className="hc hc-4">
+            <div className="hc-row">
+              <figure className="hex hc-cell hc-img" data-reveal="zoom">
+                <img src="/images/photos/naturesyde/3.jpg" alt="Naturesyde, Nashik" loading="lazy" />
+              </figure>
+              <div className="hex hc-cell hc-text" data-reveal="zoom" style={{ "--rd": "80ms" }}>
+                <div><span className="num">01</span><h3>{whyUs[0].title}</h3><p>{whyUs[0].text}</p></div>
+              </div>
+              <div className="hex hc-cell hc-text" data-reveal="zoom" style={{ "--rd": "160ms" }}>
+                <div><span className="num">02</span><h3>{whyUs[1].title}</h3><p>{whyUs[1].text}</p></div>
+              </div>
+              <div className="hex hc-cell hc-text" data-reveal="zoom" style={{ "--rd": "240ms" }}>
+                <div><span className="num">03</span><h3>{whyUs[2].title}</h3><p>{whyUs[2].text}</p></div>
+              </div>
+            </div>
+            <div className="hc-row">
+              <div className="hex hc-cell hc-text" data-reveal="zoom" style={{ "--rd": "120ms" }}>
+                <div><span className="num">04</span><h3>{whyUs[3].title}</h3><p>{whyUs[3].text}</p></div>
+              </div>
+              <div className="hex hc-cell hc-text" data-reveal="zoom" style={{ "--rd": "200ms" }}>
+                <div><span className="num">05</span><h3>{whyUs[4].title}</h3><p>{whyUs[4].text}</p></div>
+              </div>
+              <div className="hex hc-cell hc-text" data-reveal="zoom" style={{ "--rd": "280ms" }}>
+                <div><span className="num">06</span><h3>{whyUs[5].title}</h3><p>{whyUs[5].text}</p></div>
+              </div>
+              <figure className="hex hc-cell hc-img" data-reveal="zoom" style={{ "--rd": "360ms" }}>
+                <img src="/images/photos/greensyde/5.jpg" alt="Greensyde, Pimplad" loading="lazy" />
+              </figure>
+            </div>
+          </div>
         </div>
       </section>
 

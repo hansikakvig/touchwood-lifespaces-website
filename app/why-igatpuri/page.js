@@ -1,3 +1,4 @@
+import Honeycomb from "@/components/Honeycomb";
 import { CTA, PageHero, SectionHead } from "@/components/ui";
 import { igatpuri, attractions } from "@/data/site";
 
@@ -10,37 +11,18 @@ export default function WhyIgatpuri() {
       <section className="section">
         <div className="container">
           <SectionHead eyebrow="Connectivity" title={<>Between two cities, <em>above the clouds</em></>} />
-          <div className="dist" style={{ marginTop: 0 }}>
-            {igatpuri.connectivity.map((c, i) => (
-              <div key={c.place} data-reveal style={{ "--rd": `${i * 80}ms` }}><strong>{c.value}</strong><span>to {c.place}</span></div>
-            ))}
-          </div>
+          <Honeycomb cols={4} className="hc-narrow" items={igatpuri.connectivity.map((c, i) => ({ value: c.value, label: `to ${c.place}`, tone: i % 2 ? "forest" : "sand" }))} />
         </div>
       </section>
       <section className="section white">
         <div className="container">
           <SectionHead eyebrow="Around you" title="Nature, faith and everyday comfort" />
-          <div className="mosaic">
-            {attractions.map((a, i) => (
-              <figure key={a.name} data-reveal style={{ "--rd": `${(i % 4) * 70}ms` }}>
-                <img src={a.img} alt={a.name} loading="lazy" />
-                <figcaption><small>{a.type}</small>{a.name}</figcaption>
-              </figure>
-            ))}
-          </div>
+          <Honeycomb cols={5} items={attractions.map((a) => ({ img: a.img, alt: a.name, label: a.name, top: a.type }))} />
         </div>
       </section>
       <section className="section">
-        <div className="container grid-4">
-          {igatpuri.groups.map((g, i) => (
-            <div className="feature" key={g.title} data-reveal style={{ "--rd": `${i * 80}ms` }}>
-              <span className="num">0{i + 1}</span>
-              <h3>{g.title}</h3>
-              <ul className="list" style={{ marginTop: "1rem" }}>
-                {g.items.map((it) => <li key={it} style={{ fontSize: ".9rem" }}>{it}</li>)}
-              </ul>
-            </div>
-          ))}
+        <div className="container">
+          <Honeycomb cols={4} items={igatpuri.groups.map((g, i) => ({ top: `0${i + 1}`, title: g.title, list: g.items, tone: i % 2 ? "forest" : "sand" }))} />
         </div>
       </section>
       <CTA image="/images/photos/brooksyde/1.jpg" />

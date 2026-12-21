@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Gallery, ProjectCard } from "@/components/ui";
+import Honeycomb from "@/components/Honeycomb";
 import { projects, cover, photos } from "@/data/site";
 
 export function generateStaticParams() {
@@ -55,24 +56,22 @@ export default async function Project({ params }) {
             <h2 data-reveal>{p.tagline}</h2>
             <p className="pov-lead" data-reveal>{p.description}</p>
             {p.features.length > 0 && (
-              <ul className="pov-feats" data-reveal>
-                {p.features.map((f, i) => <li key={f}><span>{String(i + 1).padStart(2, "0")}</span>{f}</li>)}
-              </ul>
+              <div className="pov-hc">
+                <Honeycomb cols={3} items={p.features.map((f, i) => ({ top: String(i + 1).padStart(2, "0"), title: f, tone: i % 2 ? "forest" : "sand" }))} />
+              </div>
             )}
             <div className="btn-row" data-reveal>
               <Link href="/contact" className="btn btn-forest">{p.status === "upcoming" ? "Register interest" : "Enquire now"}</Link>
               <a href="tel:+917030060922" className="btn btn-line">Call +91 7030060922</a>
             </div>
           </div>
-          <div className="pov-media">
-            <figure className="pm-main reveal-img" data-reveal>
-              <img src={second} alt={`${p.name}`} data-parallax="0.05" />
-            </figure>
-            {third && (
-              <figure className="pm-small reveal-img" data-reveal style={{ "--rd": "200ms" }}>
-                <img src={third} alt={`${p.name}`} />
-              </figure>
-            )}
+          <div className="pov-media2">
+            <Honeycomb cols={2} gap={3} className="hc-media" items={[
+              { img: second, alt: p.name },
+              { value: p.highway, label: "to the highway", tone: "olive" },
+              { top: statusLabel[p.status], title: p.landmark, tone: "forest" },
+              { img: third || cover(p.slug), alt: p.name },
+            ]} />
           </div>
         </div>
       </section>

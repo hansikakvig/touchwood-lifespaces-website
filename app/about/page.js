@@ -1,3 +1,4 @@
+import Honeycomb from "@/components/Honeycomb";
 import { CTA, PageHero, SectionHead, Stat } from "@/components/ui";
 import { company, whyUs, nest, stats } from "@/data/site";
 
@@ -9,9 +10,12 @@ export default function About() {
       <PageHero eyebrow="About us" title={<>Peaceful living with <em>healthy returns</em></>} text={company.intro} image="/images/photos/naturesyde/4.jpg" crumbs={[["About"]]} />
       <section className="section">
         <div className="container grid-2">
-          <div className="img-reveal" data-reveal style={{ aspectRatio: "4/5" }}>
-            <img src="/images/photos/naturesyde/3.jpg" alt="Naturesyde land with mountain views, Nashik" />
-          </div>
+          <Honeycomb cols={2} gap={3} className="hc-media" items={[
+            { img: "/images/photos/naturesyde/3.jpg", alt: "Naturesyde land with mountain views, Nashik", label: "Naturesyde" },
+            { top: "12+ years", title: "Thoughtful by nature", tone: "olive" },
+            { img: "/images/photos/greensyde/1.jpg", alt: "Greensyde, Pimplad", label: "Greensyde" },
+            { img: "/images/photos/hillsyde/2.jpg", alt: "Hillsyde, Igatpuri", label: "Hillsyde" },
+          ]} />
           <div>
             <SectionHead eyebrow="Vision" title={company.vision} />
             <div data-reveal>
@@ -43,7 +47,7 @@ export default function About() {
         <div className="container">
           <SectionHead center light eyebrow="Recognition" title={<>The <em>NEST</em> standard</>} text="Projects that meet our standard for nature-integrated living." />
           <div className="nest-hex" data-reveal="zoom">{nest.map((n) => <div key={n.letter} className="hex"><span>{n.letter}</span><p>{n.word}</p></div>)}</div>
-          <div className="stats">{stats.map((s, i) => <Stat key={s.label} {...s} delay={(i % 4) * 90} />)}</div>
+          <Honeycomb cols={4} className="hc-narrow" items={stats.map((s) => ({ value: s.value, label: s.label, tone: "forest" }))} />
         </div>
       </section>
       <CTA />

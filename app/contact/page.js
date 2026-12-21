@@ -1,4 +1,5 @@
 import ContactForm from "@/components/ContactForm";
+import Honeycomb from "@/components/Honeycomb";
 import { PageHero, SectionHead } from "@/components/ui";
 import { company } from "@/data/site";
 
@@ -12,16 +13,12 @@ export default function Contact() {
         <div className="container grid-2" style={{ alignItems: "start" }}>
           <div>
             <SectionHead eyebrow="Reach us" title="Talk to the team" />
-            <ul className="list" data-reveal>
-              {company.phones.map((p) => (
-                <li key={p}><span className="muted">Phone</span><a href={`tel:${p.replace(/\s/g, "")}`}><strong>{p}</strong></a></li>
-              ))}
-              <li><span className="muted">Email</span><a href={`mailto:${company.email}`}><strong>{company.email}</strong></a></li>
-            </ul>
-            <div className="grid-2" style={{ marginTop: "3rem", gap: "2rem", alignItems: "start" }} data-reveal>
-              <div><h4 style={{ color: "var(--green)" }}>Corporate office</h4><p className="muted">{company.corporateOffice}</p></div>
-              <div><h4 style={{ color: "var(--green)" }}>Site office</h4><p className="muted">{company.siteOffice}</p></div>
-            </div>
+            <Honeycomb cols={2} gap={3} items={[
+              ...company.phones.map((p, i) => ({ top: "Call", title: p, href: `tel:${p.replace(/\s/g, "")}`, tone: i === 0 ? "olive" : "sand" })),
+              { top: "Email", title: "Write to us", text: company.email, href: `mailto:${company.email}`, tone: "forest" },
+              { top: "Corporate office", title: "Nashik", text: company.corporateOffice, tone: "sand" },
+              { top: "Site office", title: "Igatpuri", text: company.siteOffice, tone: "forest" },
+            ]} />
           </div>
           <div data-reveal="right"><ContactForm /></div>
         </div>

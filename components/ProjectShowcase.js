@@ -26,14 +26,16 @@ export default function ProjectShowcase() {
   return (
     <div className="show">
       <div className="show-cats" role="tablist">
-        {groups.map(([k, label]) => {
+        {groups.map(([k, label], gi) => {
           const items = projects.filter((p) => p.status === k);
           return (
-            <button key={k} role="tab" aria-selected={tab === k} aria-expanded={tab === k} className={tab === k ? "on" : ""} onClick={() => choose(k)}>
-              <span className="cat-count hex">{String(items.length).padStart(2, "0")}</span>
-              <strong>{label}</strong>
-              <small>{items.map((p) => p.name).join(" · ")}</small>
-              <i aria-hidden>{tab === k ? "−" : "+"}</i>
+            <button key={k} role="tab" aria-selected={tab === k} aria-expanded={tab === k} className={`hex show-hex${tab === k ? " on" : ""}`} onClick={() => choose(k)}>
+              <img src={cover(items[0].slug)} alt="" loading="lazy" />
+              <span className="show-hex-in">
+                <span className="cat-count">{String(items.length).padStart(2, "0")} projects</span>
+                <strong>{label}</strong>
+                <i aria-hidden>{tab === k ? "−" : "+"}</i>
+              </span>
             </button>
           );
         })}

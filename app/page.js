@@ -2,8 +2,9 @@ import Link from "next/link";
 import HeroSlider from "@/components/HeroSlider";
 import ProjectShowcase from "@/components/ProjectShowcase";
 import QuoteSlider from "@/components/QuoteSlider";
+import { HexLine } from "@/components/Hex";
 import { CTA, Stat } from "@/components/ui";
-import { company, nest, hillnest, naturesyde, igatpuri, invest, whyUs, attractions, posts } from "@/data/site";
+import { company, hillnest, naturesyde, igatpuri, invest, whyUs, attractions, posts } from "@/data/site";
 import { postImage } from "@/data/images";
 
 const keyStats = [
@@ -40,14 +41,20 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="phil-media">
-            <figure className="pm-main reveal-img" data-reveal>
-              <img src="/images/photos/naturesyde/2.jpg" alt="Open land and hills at Naturesyde, Nashik" data-parallax="0.06" />
+          <div className="hexes">
+            <HexLine className="hx-line1" />
+            <HexLine className="hx-line2" />
+            <figure className="hex hx-main" data-reveal="zoom">
+              <img src="/images/photos/naturesyde/2.jpg" alt="Open land and hills at Naturesyde, Nashik" />
             </figure>
-            <figure className="pm-small reveal-img" data-reveal style={{ "--rd": "200ms" }}>
+            <figure className="hex hx-b" data-reveal="zoom" style={{ "--rd": "150ms" }}>
               <img src="/images/photos/greensyde/2.jpg" alt="Open NA plot land at Greensyde, Pimplad" />
             </figure>
-            <p className="pm-cap" data-reveal>Naturesyde · Raigadnagar, Nashik</p>
+            <figure className="hex hx-c" data-reveal="zoom" style={{ "--rd": "300ms" }}>
+              <img src="/images/photos/hillsyde/1.jpg" alt="Hillsyde, Igatpuri" />
+            </figure>
+            <span className="hex hx-solid" aria-hidden><img src="/images/logo-mark.png" alt="" /></span>
+            <p className="pm-cap" data-reveal>Naturesyde · Greensyde · Hillsyde</p>
           </div>
         </div>
 
@@ -192,12 +199,10 @@ export default function Home() {
           <div className="why2-side">
             <p className="eyebrow" data-reveal>Why Touchwood</p>
             <h2 data-reveal>Built on trust, <em>designed by nature</em></h2>
-            <div className="nest2" data-reveal>
-              {nest.map((n) => (
-                <div key={n.letter}><span>{n.letter}</span><small>{n.word}</small></div>
-              ))}
-            </div>
-            <p className="muted small" data-reveal>Every Touchwood project is a NEST.</p>
+            <p className="muted" data-reveal style={{ marginTop: "1.4rem" }}>
+              Twelve years, 25+ completed projects and 1,200+ happy clients across Igatpuri and Nashik.
+            </p>
+            <Link href="/about#why-us" className="link-arrow" data-reveal style={{ marginTop: "1.6rem" }}>All eight reasons</Link>
           </div>
           <ol className="why2-list">
             {whyUs.slice(0, 6).map((w, i) => (

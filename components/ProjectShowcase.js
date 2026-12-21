@@ -30,7 +30,7 @@ export default function ProjectShowcase() {
           const items = projects.filter((p) => p.status === k);
           return (
             <button key={k} role="tab" aria-selected={tab === k} aria-expanded={tab === k} className={tab === k ? "on" : ""} onClick={() => choose(k)}>
-              <span className="cat-count">{String(items.length).padStart(2, "0")}</span>
+              <span className="cat-count hex">{String(items.length).padStart(2, "0")}</span>
               <strong>{label}</strong>
               <small>{items.map((p) => p.name).join(" · ")}</small>
               <i aria-hidden>{tab === k ? "−" : "+"}</i>

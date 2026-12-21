@@ -30,10 +30,10 @@ export default function About() {
       <section className="section white" id="why-us">
         <div className="container">
           <SectionHead eyebrow="Why us" title={<>Eight reasons families <em>choose</em> Touchwood</>} />
-          <div className="grid-4">
+          <div className="honey">
             {whyUs.map((w, i) => (
-              <div className="feature" key={w.title} data-reveal style={{ "--rd": `${(i % 4) * 80}ms` }}>
-                <span className="num">{String(i + 1).padStart(2, "0")}</span><h3>{w.title}</h3><p>{w.text}</p>
+              <div className="hex hcell" key={w.title} data-reveal="zoom" style={{ "--rd": `${(i % 4) * 80}ms` }}>
+                <div><span className="num">{String(i + 1).padStart(2, "0")}</span><h3>{w.title}</h3><p>{w.text}</p></div>
               </div>
             ))}
           </div>
@@ -42,7 +42,7 @@ export default function About() {
       <section className="section dark">
         <div className="container">
           <SectionHead center light eyebrow="Recognition" title={<>The <em>NEST</em> standard</>} text="Projects that meet our standard for nature-integrated living." />
-          <div className="nest" data-reveal="zoom">{nest.map((n) => <div key={n.letter}><span>{n.letter}</span><p>{n.word}</p></div>)}</div>
+          <div className="nest-hex" data-reveal="zoom">{nest.map((n) => <div key={n.letter} className="hex"><span>{n.letter}</span><p>{n.word}</p></div>)}</div>
           <div className="stats">{stats.map((s, i) => <Stat key={s.label} {...s} delay={(i % 4) * 90} />)}</div>
         </div>
       </section>

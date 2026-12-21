@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { CTA, Gallery, PageHero, SectionHead, Stat } from "@/components/ui";
-import { hillnest } from "@/data/site";
+import { hillnest, nest } from "@/data/site";
 
 export const metadata = { title: "Hillnest · Resort villas in Igatpuri" };
 
@@ -34,6 +34,15 @@ export default function Hillnest() {
               {hillnest.green.map((g) => <li key={g}>{g}</li>)}
             </ul>
             <p className="small" style={{ marginTop: "1.5rem" }}>Floor plans coming soon.</p>
+          </div>
+        </div>
+      </section>
+
+      <section className="section dark nest-sec">
+        <div className="container">
+          <SectionHead center light eyebrow="The Touchwood standard" title={<>Hillnest is a <em>NEST</em></>} text="Every Touchwood community is planned to be nature integrated, environment conscious, spacious and thoughtful." />
+          <div className="nest-hex" data-reveal="zoom">
+            {nest.map((n) => <div key={n.letter} className="hex"><span>{n.letter}</span><p>{n.word}</p></div>)}
           </div>
         </div>
       </section>

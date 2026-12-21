@@ -806,3 +806,72 @@ a:hover .zoom img, figure:hover > .zoom img { transform: scale(1.05); }
   .nav { inset: 70px 0 0; height: calc(100svh - 70px); }
   .xhero, .ph { padding-top: 96px; }
 }
+
+/* ============ v11: hexagons from the logo mark ============ */
+.hex { clip-path: url(#hex); -webkit-clip-path: url(#hex); }
+.hex-line { position: absolute; overflow: visible; pointer-events: none; }
+.hex-line path { fill: none; stroke: var(--olive); stroke-width: 1.2; }
+/* eyebrow accent: a small hexagon instead of a line */
+.eyebrow::before, .section-head.center .eyebrow::after, .cta .eyebrow::after, .xhero-kicker::before {
+  width: 11px; height: 12.7px; background: var(--olive);
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+}
+
+/* Home: photo honeycomb */
+.hexes { position: relative; aspect-ratio: 1 / 1.02; }
+.hexes figure { position: absolute; margin: 0; overflow: hidden; }
+.hexes img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.4s var(--ease); }
+.hexes figure:hover img { transform: scale(1.06); }
+.hx-main { width: 62%; aspect-ratio: .866; left: 30%; top: 0; }
+.hx-b { width: 40%; aspect-ratio: .866; left: 4%; top: 38%; }
+.hx-c { width: 31%; aspect-ratio: .866; left: 46%; top: 64%; }
+.hx-solid { position: absolute; width: 15%; aspect-ratio: .866; left: 17%; top: 16%; background: var(--olive); display: grid; place-items: center; }
+.hx-solid img { width: 62%; height: auto; object-fit: contain; filter: none; }
+.hx-line1 { width: 22%; aspect-ratio: .866; height: auto; right: 0; top: 70%; }
+.hx-line2 { width: 12%; aspect-ratio: .866; height: auto; left: 0; top: 2%; opacity: .6; }
+.hexes .pm-cap { bottom: 0; right: 0; }
+.js .hexes [data-reveal="zoom"] { transform: scale(.9); }
+.js .hexes [data-reveal="zoom"].in { transform: none; }
+
+/* About: honeycomb of reasons */
+.honey { display: grid; grid-template-columns: repeat(4, 1fr); column-gap: 1.2rem; padding-bottom: 9rem; }
+.hcell { aspect-ratio: .866; background: var(--ivory-2); display: grid; place-items: center; text-align: center; transition: background .5s var(--ease), color .4s; }
+.hcell:nth-child(even) { transform: translateY(50%); }
+.js .hcell[data-reveal="zoom"]:nth-child(even) { transform: translateY(50%) scale(.94); }
+.js .hcell[data-reveal="zoom"].in:nth-child(even) { transform: translateY(50%); }
+.hcell > div { padding: 0 16%; }
+.hcell .num { margin-bottom: .6rem; }
+.hcell h3 { font-size: clamp(1.15rem, 1.6vw, 1.45rem); margin-bottom: .5rem; }
+.hcell p { font-size: .84rem; color: var(--muted); line-height: 1.5; }
+.hcell:hover { background: var(--forest); }
+.hcell:hover h3 { color: var(--ivory); }
+.hcell:hover p { color: rgba(245,240,230,.75); }
+
+/* NEST as four hexagons */
+.nest-hex { display: grid; grid-template-columns: repeat(4, minmax(0, 210px)); justify-content: center; gap: 1.4rem; margin-bottom: 3rem; }
+.nest-hex .hex { aspect-ratio: .866; background: var(--forest-2); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; transition: background .5s var(--ease); }
+.nest-hex .hex:nth-child(even) { margin-top: 3.2rem; }
+.nest-hex .hex:hover { background: var(--olive); }
+.nest-hex span { font-family: var(--serif); font-size: clamp(3.4rem, 6vw, 5rem); line-height: 1; color: var(--ivory); }
+.nest-hex .hex:hover span { color: var(--forest); }
+.nest-hex p { margin-top: .6rem; font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: rgba(245,240,230,.75); padding: 0 12%; }
+.nest-hex .hex:hover p { color: var(--forest); }
+
+/* Showcase count badge */
+.cat-count.hex { width: 38px; height: 44px; display: grid; place-items: center; background: rgba(155,178,66,.16); font-size: .9rem; }
+.show-cats button.on .cat-count.hex { background: var(--olive); color: var(--forest); }
+
+@media (max-width: 1100px) {
+  .honey { grid-template-columns: repeat(2, 1fr); max-width: 560px; margin-inline: auto; padding-bottom: 7rem; row-gap: 0; }
+  .hexes { max-width: 560px; margin: 0 auto; width: 100%; }
+}
+@media (max-width: 760px) {
+  .honey { column-gap: .6rem; }
+  .hcell > div { padding: 0 12%; }
+  .hcell h3 { font-size: 1rem; }
+  .hcell p { font-size: .72rem; }
+  .hcell .num { font-size: .9rem; margin-bottom: .2rem; }
+  .nest-hex { grid-template-columns: repeat(2, minmax(0, 170px)); gap: .8rem; }
+  .nest-hex .hex:nth-child(even) { margin-top: 2rem; }
+  .hexes .pm-cap { display: none; }
+}

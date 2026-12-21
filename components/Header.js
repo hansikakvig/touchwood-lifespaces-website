@@ -31,7 +31,7 @@ export default function Header() {
   const solid = scrolled || open || !overHero;
 
   return (
-    <header className={`header ${solid ? "solid" : "clear"}`}>
+    <header className={`header ${solid ? "solid" : "clear"}${open ? " menu-open" : ""}`}>
       <div className="container header-row">
         <Link href="/" aria-label="Touchwood Lifespaces home" className="brand">
           <span className="brand-light"><Logo height={50} /></span>

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { CTA, PageHero, ProjectCard } from "@/components/ui";
 import { projects } from "@/data/site";
+import Honeycomb from "@/components/Honeycomb";
 
 export const metadata = { title: "Projects" };
 
@@ -38,6 +39,14 @@ export default async function Projects({ searchParams }) {
         image="/images/photos/naturesyde/4.jpg"
         crumbs={[["Projects"]]}
       />
+      <section className="section logos-sec">
+        <div className="container">
+          <Honeycomb cols={6} className="hc-logos" items={[
+            ...projects.map((p) => ({ logo: `/images/projects/${p.slug}.png`, alt: p.name, href: `/projects/${p.slug}` })),
+            { logo: "/images/logo-color.png", alt: "Touchwood Lifespaces", href: "/about" },
+          ]} />
+        </div>
+      </section>
       <section className="section">
         <div className="container">
           <div className="filter-row">

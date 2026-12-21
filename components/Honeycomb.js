@@ -5,6 +5,7 @@ import Link from "next/link";
 //   { img, alt, label }                       a photo that fills the hexagon
 //   { title, text, top, tone, href }          an info card (tone: sand | forest | olive | white)
 //   { value, label, tone }                    a number, like a stat
+//   { logo, alt, href }                       a project logo on a light hexagon
 export default function Honeycomb({ items, cols = 4, gap = 1.4, className = "", rows: forceRows }) {
   const single = items.length <= cols;
   const w = single ? (100 - gap * (cols - 1)) / cols : (100 - gap * (cols - 0.5)) / (cols + 0.5);
@@ -29,6 +30,14 @@ function Cell({ it, i }) {
   const delay = { "--rd": `${(i % 4) * 90}ms` };
   // e2 / e3: cells that sit lower in the 2- and 3-column phone and tablet layouts
   const pos = `${i % 2 === 1 ? " e2" : ""}${i % 3 === 1 ? " e3" : ""}`;
+  if (it.logo) {
+    const body = <img src={it.logo} alt={it.alt || ""} loading="lazy" />;
+    return it.href ? (
+      <Link href={it.href} className={`hex hc-cell hc-logo-cell${pos}`} data-reveal="zoom" style={delay} aria-label={it.alt}>{body}</Link>
+    ) : (
+      <div className={`hex hc-cell hc-logo-cell${pos}`} data-reveal="zoom" style={delay}>{body}</div>
+    );
+  }
   if (it.img) {
     const body = (
       <>

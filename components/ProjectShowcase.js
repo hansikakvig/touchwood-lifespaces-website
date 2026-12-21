@@ -54,6 +54,7 @@ export default function ProjectShowcase() {
                 >
                   <span className="show-num">{String(n + 1).padStart(2, "0")}</span>
                   <span className="show-name">
+                    <img className="show-logo" src={`/images/projects/${p.slug}.png`} alt="" loading="lazy" />
                     <strong>{p.name}</strong>
                     <em>{p.tagline}</em>
                   </span>

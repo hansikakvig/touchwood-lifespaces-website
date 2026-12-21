@@ -26,7 +26,7 @@ export default function BlogList({ posts }) {
             <span className="post-tag">{feature.tag} · {feature.read} min read</span>
             <h2>{feature.title}</h2>
             <p className="muted">{feature.excerpt}</p>
-            <span className="link-arrow">Read the article</span>
+            <span className="btn btn-line btn-sm read-more">Read more</span>
           </div>
         </Link>
       )}
@@ -34,10 +34,11 @@ export default function BlogList({ posts }) {
       <div className="bl-grid" key={tag}>
         {rest.map((p, i) => (
           <Link key={p.slug} href={`/blog/${p.slug}`} className="bl-item" style={{ "--rd": `${(i % 3) * 70}ms` }}>
-            <div className="zoom hex"><img src={p.image} alt="" loading="lazy" /></div>
+            <div className="zoom"><img src={p.image} alt="" loading="lazy" /></div>
             <span className="post-tag">{p.tag} · {p.read} min read</span>
             <h3>{p.title}</h3>
             <p>{p.excerpt}</p>
+            <span className="btn btn-line btn-sm read-more">Read more</span>
           </Link>
         ))}
       </div>

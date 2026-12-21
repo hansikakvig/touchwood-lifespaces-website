@@ -288,9 +288,10 @@ export default function Home() {
           <div className="j2">
             {latest.map((p, i) => (
               <Link key={p.slug} href={`/blog/${p.slug}`} className={`j2-item j2-${i + 1}`} data-reveal style={{ "--rd": `${i * 100}ms` }}>
-                <div className="zoom hex"><img src={postImage(p)} alt="" loading="lazy" /></div>
+                <div className="zoom"><img src={postImage(p)} alt="" loading="lazy" /></div>
                 <span className="post-tag">{p.tag}</span>
                 <h3>{p.title}</h3>
+                <span className="btn btn-line btn-sm read-more">Read more</span>
               </Link>
             ))}
           </div>

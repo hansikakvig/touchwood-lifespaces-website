@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Honeycomb from "@/components/Honeycomb";
+import HexCards from "@/components/HexCards";
 import { CTA, PageHero, SectionHead } from "@/components/ui";
 import { invest } from "@/data/site";
 
@@ -35,7 +36,7 @@ export default function Invest() {
       <section className="section">
         <div className="container">
           <SectionHead eyebrow="Why land" title={<>Why NA plots <em>make sense</em></>} />
-          <Honeycomb cols={4} items={invest.reasons.map((r, i) => ({ top: `0${i + 1}`, title: r.title, text: r.text, tone: i % 2 ? "forest" : "sand" }))} />
+          <HexCards cols={4} items={invest.reasons.map((r) => ({ title: r.title, text: r.text }))} />
           <p style={{ marginTop: "2.5rem" }}><Link href="/naturesyde" className="link-arrow">See Naturesyde, our 20-acre layout near Nashik</Link></p>
         </div>
       </section>

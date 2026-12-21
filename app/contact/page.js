@@ -1,5 +1,5 @@
 import ContactForm from "@/components/ContactForm";
-import Honeycomb from "@/components/Honeycomb";
+import HexCards from "@/components/HexCards";
 import { PageHero, SectionHead } from "@/components/ui";
 import { company } from "@/data/site";
 
@@ -13,11 +13,11 @@ export default function Contact() {
         <div className="container grid-2" style={{ alignItems: "start" }}>
           <div>
             <SectionHead eyebrow="Reach us" title="Talk to the team" />
-            <Honeycomb cols={2} gap={3} items={[
-              ...company.phones.map((p, i) => ({ top: "Call", title: p, href: `tel:${p.replace(/\s/g, "")}`, tone: i === 0 ? "olive" : "sand" })),
-              { top: "Email", title: "Write to us", text: company.email, href: `mailto:${company.email}`, tone: "forest" },
-              { top: "Corporate office", title: "Nashik", text: company.corporateOffice, tone: "sand" },
-              { top: "Site office", title: "Igatpuri", text: company.siteOffice, tone: "forest" },
+            <HexCards cols={1} className="hxc-list" items={[
+              { badge: "☎", top: "Call us", title: company.phones.join("  ·  "), href: `tel:${company.phones[0].replace(/\s/g, "")}` },
+              { badge: "@", top: "Write to us", title: company.email, href: `mailto:${company.email}` },
+              { badge: "N", top: "Corporate office", title: "Nashik", text: company.corporateOffice },
+              { badge: "I", top: "Site office", title: "Igatpuri", text: company.siteOffice },
             ]} />
           </div>
           <div data-reveal="right"><ContactForm /></div>

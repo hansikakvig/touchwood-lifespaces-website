@@ -1,4 +1,5 @@
 import Honeycomb from "@/components/Honeycomb";
+import HexCards from "@/components/HexCards";
 import { CTA, PageHero, SectionHead } from "@/components/ui";
 import { igatpuri, attractions } from "@/data/site";
 
@@ -22,7 +23,7 @@ export default function WhyIgatpuri() {
       </section>
       <section className="section">
         <div className="container">
-          <Honeycomb cols={4} items={igatpuri.groups.map((g, i) => ({ top: `0${i + 1}`, title: g.title, list: g.items, tone: i % 2 ? "forest" : "sand" }))} />
+          <HexCards cols={4} items={igatpuri.groups.map((g) => ({ title: g.title, list: g.items }))} />
         </div>
       </section>
       <CTA image="/images/photos/brooksyde/1.jpg" />

@@ -5,13 +5,9 @@ import { company } from "@/data/site";
 export default function Footer() {
   return (
     <footer className="footer">
-      <div className="container footer-top" data-reveal>
-        <h2>Ready to own a view<br />for a lifetime?</h2>
-        <Link href="/contact" className="btn btn-olive">Book a site visit</Link>
-      </div>
       <div className="container footer-grid">
         <div>
-          <Logo height={56} />
+          <Logo color height={56} />
           <p className="footer-promise">{company.promise}</p>
           <div className="social">
             {Object.entries(company.social).map(([k, v]) => (

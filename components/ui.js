@@ -50,7 +50,8 @@ export function ProjectCard({ p }) {
       </div>
       <div className="pcard-body">
         <div>
-          <h3>{p.name}</h3>
+          <img className="pcard-logo" src={`/images/projects/${p.slug}.png`} alt="" loading="lazy" />
+          <h3 className="sr-only">{p.name}</h3>
           <p className="pcard-tag">{p.tagline}</p>
         </div>
         <p className="pcard-meta">
@@ -90,15 +91,17 @@ export function CTA({
 }) {
   return (
     <section className="cta">
-      <div className="cta-bg" style={{ backgroundImage: `url(${image})` }} />
-      <div className="container cta-inner" data-reveal>
-        <p className="eyebrow light">Visit us</p>
-        <h2>{title}</h2>
-        <p>{text}</p>
-        <div className="btn-row center">
-          <Link href="/contact" className="btn btn-ivory">Book a site visit</Link>
-          <a href="tel:+917030060922" className="btn btn-glass">Call +91 7030060922</a>
+      <div className="container cta-grid">
+        <div className="cta-inner" data-reveal>
+          <p className="eyebrow">Visit us</p>
+          <h2>{title}</h2>
+          <p>{text}</p>
+          <div className="btn-row">
+            <Link href="/contact" className="btn btn-forest">Book a site visit</Link>
+            <a href="tel:+917030060922" className="link-arrow">or call +91 7030060922</a>
+          </div>
         </div>
+        <figure className="hex cta-hex" data-reveal="zoom"><img src={image} alt="" loading="lazy" /></figure>
       </div>
     </section>
   );

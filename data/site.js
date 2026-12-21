@@ -1,6 +1,3 @@
-// All content is taken from the current touchwoodlifespaces.com website.
-// Edit text here and every page updates.
-
 export const company = {
   name: "Touchwood Lifespaces",
   promise: "Peaceful Living with Healthy Returns",

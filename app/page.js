@@ -2,7 +2,6 @@ import Link from "next/link";
 import HeroSlider from "@/components/HeroSlider";
 import ProjectShowcase from "@/components/ProjectShowcase";
 import QuoteSlider from "@/components/QuoteSlider";
-import PhotoSlider from "@/components/PhotoSlider";
 import Honeycomb from "@/components/Honeycomb";
 import { CTABand, Stat } from "@/components/ui";
 import { company, hillnest, naturesyde, igatpuri, invest, whyUs, attractions, posts } from "@/data/site";
@@ -265,20 +264,6 @@ export default function Home() {
             <Link href="/invest" className="btn btn-ivory">Discover your space</Link>
             <Link href="/contact" className="btn btn-glass">Talk to an advisor</Link>
           </div>
-        </div>
-      </section>
-
-      {/* 7b. Photo slider */}
-      <section className="section ps-sec">
-        <div className="container">
-          <div className="head-row">
-            <div className="section-head" data-reveal>
-              <p className="eyebrow">Land you can walk on</p>
-              <h2>Places we are <em>building now</em></h2>
-            </div>
-            <p className="ps-lead" data-reveal>Open NA plots, hill-facing bungalows and resort villas across Igatpuri and Nashik. Every layout begins with the land and the view.</p>
-          </div>
-          <PhotoSlider />
         </div>
       </section>
 

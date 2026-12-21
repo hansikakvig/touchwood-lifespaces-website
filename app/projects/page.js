@@ -11,6 +11,11 @@ const tabs = [
   ["completed", "Completed"],
   ["upcoming", "Upcoming"],
 ];
+const heroCopy = {
+  completed: { label: "Completed", title: <>Completed, <em>lived in</em> and loved</>, text: "Retreats at Touchwood Bliss, Igatpuri, that families already enjoy.", image: "/images/photos/farmsyde/1.jpg" },
+  ongoing: { label: "Ongoing", title: <>Ongoing, <em>ready</em> to walk</>, text: "Villa and plot communities across Igatpuri and Nashik, open for site visits now.", image: "/images/photos/hillsyde/1.jpg" },
+  upcoming: { label: "Upcoming", title: <>Upcoming, <em>coming soon</em></>, text: "Four new projects on the way in Igatpuri. Register early to hear first.", image: "/images/photos/forestsyde/1.jpg" },
+};
 const typeLabel = { plots: "NA plots", villas: "Villas & bungalows", resort: "Resort stays" };
 
 export default async function Projects({ searchParams }) {
@@ -33,13 +38,14 @@ export default async function Projects({ searchParams }) {
   return (
     <>
       <PageHero
-        eyebrow="Our projects"
-        title={<>Eleven projects, <em>one</em> element of nature each</>}
-        text="Completed retreats at Touchwood Bliss, ongoing villa and plot communities across Igatpuri and Nashik, and four new projects on the way."
-        image="/images/photos/naturesyde/4.jpg"
-        crumbs={[["Projects"]]}
+        eyebrow={status === "all" ? "Our projects" : `${heroCopy[status].label} projects`}
+        title={status === "all" ? <>Eleven projects, <em>one</em> element of nature each</> : heroCopy[status].title}
+        text={status === "all" ? "Completed retreats at Touchwood Bliss, ongoing villa and plot communities across Igatpuri and Nashik, and four new projects on the way." : heroCopy[status].text}
+        image={status === "all" ? "/images/photos/naturesyde/4.jpg" : heroCopy[status].image}
+        crumbs={status === "all" ? [["Projects"]] : [["Projects", "/projects"], [heroCopy[status].label]]}
       />
-      <section className="section logos-sec">
+      {status === "all" && (
+        <section className="section logos-sec">
         <div className="container">
           <Honeycomb cols={6} className="hc-logos" items={[
             ...projects.map((p) => ({ logo: `/images/projects/${p.slug}.png`, alt: p.name, href: `/projects/${p.slug}` })),
@@ -47,6 +53,7 @@ export default async function Projects({ searchParams }) {
           ]} />
         </div>
       </section>
+      )}
       <section className="section">
         <div className="container">
           <div className="filter-row">

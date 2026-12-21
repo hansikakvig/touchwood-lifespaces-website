@@ -2,8 +2,9 @@ import Link from "next/link";
 import HeroSlider from "@/components/HeroSlider";
 import ProjectShowcase from "@/components/ProjectShowcase";
 import QuoteSlider from "@/components/QuoteSlider";
+import PhotoSlider from "@/components/PhotoSlider";
 import Honeycomb from "@/components/Honeycomb";
-import { CTA, Stat } from "@/components/ui";
+import { CTABand, Stat } from "@/components/ui";
 import { company, hillnest, naturesyde, igatpuri, invest, whyUs, attractions, posts } from "@/data/site";
 import { postImage } from "@/data/images";
 
@@ -267,6 +268,20 @@ export default function Home() {
         </div>
       </section>
 
+      {/* 7b. Photo slider */}
+      <section className="section ps-sec">
+        <div className="container">
+          <div className="head-row">
+            <div className="section-head" data-reveal>
+              <p className="eyebrow">Land you can walk on</p>
+              <h2>Places we are <em>building now</em></h2>
+            </div>
+            <p className="ps-lead" data-reveal>Open NA plots, hill-facing bungalows and resort villas across Igatpuri and Nashik. Every layout begins with the land and the view.</p>
+          </div>
+          <PhotoSlider />
+        </div>
+      </section>
+
       {/* 8. Client words */}
       <section className="section quotes2">
         <div className="container quotes2-grid">
@@ -302,8 +317,7 @@ export default function Home() {
         </div>
       </section>
 
-      <CTA
-        image="/images/photos/valleysyde/1.jpg"
+      <CTABand
         title="Discover your space in the Sahyadris"
         text="Book a site visit to Igatpuri or Nashik. We'll walk you through the land, the views and the paperwork."
       />

@@ -108,6 +108,24 @@ export function CTA({
   );
 }
 
+// The home page's closing band, as in the first version: deep green, text left, actions right.
+export function CTABand({ title = "Find your piece of nature", text = "Book a site visit to Igatpuri or Nashik. We'll show you the land, the views and the paperwork." }) {
+  return (
+    <section className="cta-band">
+      <div className="container cta-band-inner" data-reveal>
+        <div>
+          <h2>{title}</h2>
+          <p>{text}</p>
+        </div>
+        <div className="cta-actions">
+          <Link href="/contact" className="btn btn-ivory">Book a site visit</Link>
+          <a href="tel:+917030060922" className="btn btn-glass">Call +91 7030060922</a>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export function FaqList({ items }) {
   return (
     <div className="faq">
